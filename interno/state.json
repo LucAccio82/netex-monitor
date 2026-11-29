@@ -162,11 +162,11 @@
     }
   },
   "NUT-ITC1.LVL-2": {
-    "modification_time": "2026-11-28T08:11:43.895+00:00",
-    "file": "IT-CCISS-NeTEx_L2_ITC1_611280300_2026_11_28_09_10_35.xml.zip",
-    "sha256": "4def97a8bb8e30e71cf868f811c5a699c09432c82e0499ed95f408d15bd2d0b2",
+    "modification_time": "2026-11-29T07:22:51.008+00:00",
+    "file": "IT-CCISS-NeTEx_L2_ITC1_611290300_2026_11_29_08_21_59.xml.zip",
+    "sha256": "b753a6ca7925564cf5fac176f7159f4df0bb0403c6e783e4ae10bc1693df0538",
     "last_status": "feed_warning",
-    "checked_at": "2026-11-28T15:44:44",
+    "checked_at": "2026-11-29T15:55:56",
     "transit_stats": {
       "stops": 19378,
       "patterns": 4763,
@@ -179,55 +179,55 @@
       "transfers": 332947
     },
     "feed": {
-      "ref_date": "2026-11-28",
+      "ref_date": "2026-11-29",
       "windows": {
         "now": [
-          "2026-11-28",
-          "2026-12-04"
+          "2026-11-29",
+          "2026-12-05"
         ],
         "horizon": [
-          "2026-12-12",
-          "2026-12-18"
+          "2026-12-13",
+          "2026-12-19"
         ]
       },
       "lines": 611,
-      "stop_places": 19357,
-      "service_journeys": 46800,
-      "sj_active_now": 41494,
-      "sj_active_horizon": 39735,
-      "sj_expired": 4083,
-      "sj_expired_pct": 8.7,
+      "stop_places": 19351,
+      "service_journeys": 46141,
+      "sj_active_now": 41497,
+      "sj_active_horizon": 39741,
+      "sj_expired": 3796,
+      "sj_expired_pct": 8.2,
       "operators_with_lines": 21
     },
     "warnings": [
-      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-12 e 2026-12-18)",
-      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-12 e 2026-12-18)"
+      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-13 e 2026-12-19)",
+      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-13 e 2026-12-19)"
     ],
-    "warnings_date": "2026-11-28",
+    "warnings_date": "2026-11-29",
     "operator_stats": {
-      "file": "IT-CCISS-NeTEx_L2_ITC1_611280300_2026_11_28_09_10_35.xml.zip",
-      "seconds": 13,
-      "ref_date": "2026-11-28",
+      "file": "IT-CCISS-NeTEx_L2_ITC1_611290300_2026_11_29_08_21_59.xml.zip",
+      "seconds": 17,
+      "ref_date": "2026-11-29",
       "windows": {
         "now": [
-          "2026-11-28",
-          "2026-12-04"
+          "2026-11-29",
+          "2026-12-05"
         ],
         "horizon": [
-          "2026-12-12",
-          "2026-12-18"
+          "2026-12-13",
+          "2026-12-19"
         ]
       },
       "totals": {
         "Line": 611,
-        "StopPlace": 19357,
-        "ServiceJourney": 46800,
-        "sj_active_now": 41494,
-        "sj_active_horizon": 39735,
-        "sj_expired": 4083,
-        "DayType": 4496,
+        "StopPlace": 19351,
+        "ServiceJourney": 46141,
+        "sj_active_now": 41497,
+        "sj_active_horizon": 39741,
+        "sj_expired": 3796,
+        "DayType": 4486,
         "unattributed_sj": 0,
-        "sj_expired_pct": 8.7
+        "sj_expired_pct": 8.2
       },
       "operators": {
         "IT:ITC1:Operator:_Business_Owner_at_Location": {
@@ -728,10 +728,10 @@
             "IT:ITC1:Operator:08559940013:1:op:1"
           ],
           "lines": 297,
-          "service_journeys": 36484,
-          "sj_active_now": 34797,
-          "sj_active_horizon": 33038,
-          "sj_expired": 679,
+          "service_journeys": 35825,
+          "sj_active_now": 34800,
+          "sj_active_horizon": 33044,
+          "sj_expired": 392,
           "modes": {
             "bus": 296,
             "metro": 1
@@ -1421,67 +1421,67 @@
     }
   },
   "NUT-ITC1.LVL-1": {
-    "modification_time": "2026-11-28T07:43:20.816+00:00",
-    "file": "IT-CCISS-NeTEx_L1_ITC1_611280300_2026_11_28_08_41_51.xml.zip",
-    "sha256": "1f0ff368e13c4b82fc8d3df61dedf0f0fa723820c3c96d81aabd670acc81fcce",
+    "modification_time": "2026-11-29T07:06:57.581+00:00",
+    "file": "IT-CCISS-NeTEx_L1_ITC1_611290300_2026_11_29_08_06_32.xml.zip",
+    "sha256": "3b4a9759220b4a295bd7e289946ada334c5a4646de38525b468425cc810402c1",
     "last_status": "feed_warning",
-    "checked_at": "2026-11-28T15:44:44",
+    "checked_at": "2026-11-29T15:55:56",
     "transit_stats": null,
     "feed": {
-      "ref_date": "2026-11-28",
+      "ref_date": "2026-11-29",
       "windows": {
         "now": [
-          "2026-11-28",
-          "2026-12-04"
+          "2026-11-29",
+          "2026-12-05"
         ],
         "horizon": [
-          "2026-12-12",
-          "2026-12-18"
+          "2026-12-13",
+          "2026-12-19"
         ]
       },
       "lines": 1134,
-      "stop_places": 30001,
-      "service_journeys": 55706,
-      "sj_active_now": 47525,
-      "sj_active_horizon": 45770,
-      "sj_expired": 6510,
-      "sj_expired_pct": 11.7,
+      "stop_places": 29995,
+      "service_journeys": 55047,
+      "sj_active_now": 47532,
+      "sj_active_horizon": 45776,
+      "sj_expired": 6223,
+      "sj_expired_pct": 11.3,
       "operators_with_lines": 57
     },
     "warnings": [
-      "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-12 e 2026-12-18)",
-      "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-12 e 2026-12-18)",
-      "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-12 e 2026-12-18)",
-      "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-12 e 2026-12-18)",
-      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-12 e 2026-12-18)",
-      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-12 e 2026-12-18)",
-      "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-12 e 2026-12-18)"
+      "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-13 e 2026-12-19)",
+      "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-13 e 2026-12-19)",
+      "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-13 e 2026-12-19)",
+      "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-13 e 2026-12-19)",
+      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-13 e 2026-12-19)",
+      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-13 e 2026-12-19)",
+      "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-13 e 2026-12-19)"
     ],
-    "warnings_date": "2026-11-28",
+    "warnings_date": "2026-11-29",
     "operator_stats": {
-      "file": "IT-CCISS-NeTEx_L1_ITC1_611280300_2026_11_28_08_41_51.xml.zip",
-      "seconds": 14,
-      "ref_date": "2026-11-28",
+      "file": "IT-CCISS-NeTEx_L1_ITC1_611290300_2026_11_29_08_06_32.xml.zip",
+      "seconds": 19,
+      "ref_date": "2026-11-29",
       "windows": {
         "now": [
-          "2026-11-28",
-          "2026-12-04"
+          "2026-11-29",
+          "2026-12-05"
         ],
         "horizon": [
-          "2026-12-12",
-          "2026-12-18"
+          "2026-12-13",
+          "2026-12-19"
         ]
       },
       "totals": {
         "Line": 1134,
-        "StopPlace": 30001,
-        "ServiceJourney": 55706,
-        "sj_active_now": 47525,
-        "sj_active_horizon": 45770,
-        "sj_expired": 6510,
-        "DayType": 10986,
+        "StopPlace": 29995,
+        "ServiceJourney": 55047,
+        "sj_active_now": 47532,
+        "sj_active_horizon": 45776,
+        "sj_expired": 6223,
+        "DayType": 10976,
         "unattributed_sj": 0,
-        "sj_expired_pct": 11.7
+        "sj_expired_pct": 11.3
       },
       "operators": {
         "IT:ITC1:Operator:_Business_Owner_at_Location": {
@@ -1988,7 +1988,7 @@
           ],
           "lines": 187,
           "service_journeys": 3738,
-          "sj_active_now": 3458,
+          "sj_active_now": 3462,
           "sj_active_horizon": 3462,
           "sj_expired": 0,
           "modes": {
@@ -2291,10 +2291,10 @@
             "IT:ITC1:Operator:08559940013:1:op:1"
           ],
           "lines": 297,
-          "service_journeys": 36484,
-          "sj_active_now": 34797,
-          "sj_active_horizon": 33038,
-          "sj_expired": 679,
+          "service_journeys": 35825,
+          "sj_active_now": 34800,
+          "sj_active_horizon": 33044,
+          "sj_expired": 392,
           "modes": {
             "bus": 296,
             "metro": 1
@@ -3102,7 +3102,7 @@
         "incoerenza livelli: STAC Autoticino ha 227 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: Trotta Bus ha 152 corse attive in L1 e nessuna in L2"
       ],
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     }
   }
 }
