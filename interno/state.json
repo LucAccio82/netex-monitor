@@ -162,11 +162,11 @@
     }
   },
   "NUT-ITC1.LVL-2": {
-    "modification_time": "2026-11-30T08:13:33.773+00:00",
-    "file": "IT-CCISS-NeTEx_L2_ITC1_611300300_2026_11_30_09_11_47.xml.zip",
-    "sha256": "07ee41c70950345bbc694c6a7a1f8f16c1e52f19b6fec7ec51ea52034639564e",
+    "modification_time": "2026-12-01T08:47:44.949+00:00",
+    "file": "IT-CCISS-NeTEx_L2_ITC1_612010300_2026_12_01_09_45_57.xml.zip",
+    "sha256": "5163fb134aafb9829fb202ca6c8d9cc7612cfb2494718931c3da42f0fe6c65b0",
     "last_status": "feed_warning",
-    "checked_at": "2026-11-30T19:32:58",
+    "checked_at": "2026-12-02T03:16:26",
     "transit_stats": {
       "stops": 19378,
       "patterns": 4763,
@@ -179,55 +179,55 @@
       "transfers": 332947
     },
     "feed": {
-      "ref_date": "2026-11-30",
+      "ref_date": "2026-12-02",
       "windows": {
         "now": [
-          "2026-11-30",
-          "2026-12-06"
+          "2026-12-02",
+          "2026-12-08"
         ],
         "horizon": [
-          "2026-12-14",
-          "2026-12-20"
+          "2026-12-16",
+          "2026-12-22"
         ]
       },
       "lines": 611,
       "stop_places": 19351,
       "service_journeys": 46389,
-      "sj_active_now": 41434,
-      "sj_active_horizon": 39772,
-      "sj_expired": 4023,
-      "sj_expired_pct": 8.7,
+      "sj_active_now": 39687,
+      "sj_active_horizon": 39777,
+      "sj_expired": 5788,
+      "sj_expired_pct": 12.5,
       "operators_with_lines": 21
     },
     "warnings": [
-      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-14 e 2026-12-20)",
-      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-14 e 2026-12-20)"
+      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
+      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)"
     ],
-    "warnings_date": "2026-11-30",
+    "warnings_date": "2026-12-02",
     "operator_stats": {
-      "file": "IT-CCISS-NeTEx_L2_ITC1_611300300_2026_11_30_09_11_47.xml.zip",
+      "file": "IT-CCISS-NeTEx_L2_ITC1_612010300_2026_12_01_09_45_57.xml.zip",
       "seconds": 18,
-      "ref_date": "2026-11-30",
+      "ref_date": "2026-12-02",
       "windows": {
         "now": [
-          "2026-11-30",
-          "2026-12-06"
+          "2026-12-02",
+          "2026-12-08"
         ],
         "horizon": [
-          "2026-12-14",
-          "2026-12-20"
+          "2026-12-16",
+          "2026-12-22"
         ]
       },
       "totals": {
         "Line": 611,
         "StopPlace": 19351,
         "ServiceJourney": 46389,
-        "sj_active_now": 41434,
-        "sj_active_horizon": 39772,
-        "sj_expired": 4023,
-        "DayType": 4491,
+        "sj_active_now": 39687,
+        "sj_active_horizon": 39777,
+        "sj_expired": 5788,
+        "DayType": 4490,
         "unattributed_sj": 0,
-        "sj_expired_pct": 8.7
+        "sj_expired_pct": 12.5
       },
       "operators": {
         "IT:ITC1:Operator:_Business_Owner_at_Location": {
@@ -323,8 +323,8 @@
           ],
           "lines": 30,
           "service_journeys": 1651,
-          "sj_active_now": 1585,
-          "sj_active_horizon": 1585,
+          "sj_active_now": 1629,
+          "sj_active_horizon": 1589,
           "sj_expired": 0,
           "modes": {
             "bus": 30
@@ -351,7 +351,7 @@
           ],
           "lines": 68,
           "service_journeys": 1600,
-          "sj_active_now": 1155,
+          "sj_active_now": 1373,
           "sj_active_horizon": 1239,
           "sj_expired": 0,
           "modes": {
@@ -415,7 +415,7 @@
           ],
           "lines": 25,
           "service_journeys": 291,
-          "sj_active_now": 291,
+          "sj_active_now": 284,
           "sj_active_horizon": 291,
           "sj_expired": 0,
           "modes": {
@@ -457,7 +457,7 @@
           ],
           "lines": 7,
           "service_journeys": 134,
-          "sj_active_now": 134,
+          "sj_active_now": 132,
           "sj_active_horizon": 134,
           "sj_expired": 0,
           "modes": {
@@ -495,8 +495,8 @@
           ],
           "lines": 5,
           "service_journeys": 73,
-          "sj_active_now": 72,
-          "sj_active_horizon": 72,
+          "sj_active_now": 73,
+          "sj_active_horizon": 73,
           "sj_expired": 0,
           "modes": {
             "bus": 5
@@ -729,9 +729,9 @@
           ],
           "lines": 297,
           "service_journeys": 35825,
-          "sj_active_now": 34790,
+          "sj_active_now": 32846,
           "sj_active_horizon": 33044,
-          "sj_expired": 619,
+          "sj_expired": 2384,
           "modes": {
             "bus": 296,
             "metro": 1
@@ -828,7 +828,7 @@
           ],
           "lines": 4,
           "service_journeys": 44,
-          "sj_active_now": 44,
+          "sj_active_now": 40,
           "sj_active_horizon": 44,
           "sj_expired": 0,
           "modes": {
@@ -902,7 +902,7 @@
           ],
           "lines": 1,
           "service_journeys": 24,
-          "sj_active_now": 24,
+          "sj_active_now": 22,
           "sj_active_horizon": 24,
           "sj_expired": 0,
           "modes": {
@@ -976,7 +976,7 @@
           ],
           "lines": 7,
           "service_journeys": 146,
-          "sj_active_now": 146,
+          "sj_active_now": 144,
           "sj_active_horizon": 146,
           "sj_expired": 0,
           "modes": {
@@ -1040,7 +1040,7 @@
           ],
           "lines": 8,
           "service_journeys": 156,
-          "sj_active_now": 156,
+          "sj_active_now": 154,
           "sj_active_horizon": 156,
           "sj_expired": 0,
           "modes": {
@@ -1054,7 +1054,7 @@
           ],
           "lines": 32,
           "service_journeys": 1213,
-          "sj_active_now": 1213,
+          "sj_active_now": 1167,
           "sj_active_horizon": 1213,
           "sj_expired": 0,
           "modes": {
@@ -1131,7 +1131,7 @@
           ],
           "lines": 16,
           "service_journeys": 88,
-          "sj_active_now": 84,
+          "sj_active_now": 83,
           "sj_active_horizon": 84,
           "sj_expired": 0,
           "modes": {
@@ -1421,67 +1421,67 @@
     }
   },
   "NUT-ITC1.LVL-1": {
-    "modification_time": "2026-11-30T07:34:07.638+00:00",
-    "file": "IT-CCISS-NeTEx_L1_ITC1_611300300_2026_11_30_08_32_41.xml.zip",
-    "sha256": "578933e5adc57f3d6f64d2e11f59b8e927230a3404472d5210ceaf97b9db3284",
+    "modification_time": "2026-12-01T07:52:27.154+00:00",
+    "file": "IT-CCISS-NeTEx_L1_ITC1_612010300_2026_12_01_08_50_54.xml.zip",
+    "sha256": "cb2528b991e0e5c10253eb056c9a6f7e4772c1b0972470a0165aef2a51b3e990",
     "last_status": "feed_warning",
-    "checked_at": "2026-11-30T19:32:58",
+    "checked_at": "2026-12-02T03:16:26",
     "transit_stats": null,
     "feed": {
-      "ref_date": "2026-11-30",
+      "ref_date": "2026-12-02",
       "windows": {
         "now": [
-          "2026-11-30",
-          "2026-12-06"
+          "2026-12-02",
+          "2026-12-08"
         ],
         "horizon": [
-          "2026-12-14",
-          "2026-12-20"
+          "2026-12-16",
+          "2026-12-22"
         ]
       },
       "lines": 1134,
       "stop_places": 29995,
       "service_journeys": 55295,
-      "sj_active_now": 47469,
-      "sj_active_horizon": 45789,
-      "sj_expired": 6450,
-      "sj_expired_pct": 11.7,
+      "sj_active_now": 46045,
+      "sj_active_horizon": 45794,
+      "sj_expired": 8215,
+      "sj_expired_pct": 14.9,
       "operators_with_lines": 57
     },
     "warnings": [
-      "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-14 e 2026-12-20)",
-      "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-14 e 2026-12-20)",
-      "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-14 e 2026-12-20)",
-      "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-14 e 2026-12-20)",
-      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-14 e 2026-12-20)",
-      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-14 e 2026-12-20)",
-      "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-14 e 2026-12-20)"
+      "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
+      "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
+      "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
+      "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
+      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
+      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
+      "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)"
     ],
-    "warnings_date": "2026-11-30",
+    "warnings_date": "2026-12-02",
     "operator_stats": {
-      "file": "IT-CCISS-NeTEx_L1_ITC1_611300300_2026_11_30_08_32_41.xml.zip",
+      "file": "IT-CCISS-NeTEx_L1_ITC1_612010300_2026_12_01_08_50_54.xml.zip",
       "seconds": 19,
-      "ref_date": "2026-11-30",
+      "ref_date": "2026-12-02",
       "windows": {
         "now": [
-          "2026-11-30",
-          "2026-12-06"
+          "2026-12-02",
+          "2026-12-08"
         ],
         "horizon": [
-          "2026-12-14",
-          "2026-12-20"
+          "2026-12-16",
+          "2026-12-22"
         ]
       },
       "totals": {
         "Line": 1134,
         "StopPlace": 29995,
         "ServiceJourney": 55295,
-        "sj_active_now": 47469,
-        "sj_active_horizon": 45789,
-        "sj_expired": 6450,
-        "DayType": 10981,
+        "sj_active_now": 46045,
+        "sj_active_horizon": 45794,
+        "sj_expired": 8215,
+        "DayType": 10980,
         "unattributed_sj": 0,
-        "sj_expired_pct": 11.7
+        "sj_expired_pct": 14.9
       },
       "operators": {
         "IT:ITC1:Operator:_Business_Owner_at_Location": {
@@ -1646,8 +1646,8 @@
           ],
           "lines": 30,
           "service_journeys": 1651,
-          "sj_active_now": 1585,
-          "sj_active_horizon": 1585,
+          "sj_active_now": 1629,
+          "sj_active_horizon": 1589,
           "sj_expired": 0,
           "modes": {
             "bus": 30
@@ -1674,7 +1674,7 @@
           ],
           "lines": 68,
           "service_journeys": 1600,
-          "sj_active_now": 1155,
+          "sj_active_now": 1373,
           "sj_active_horizon": 1239,
           "sj_expired": 0,
           "modes": {
@@ -1750,7 +1750,7 @@
           ],
           "lines": 27,
           "service_journeys": 408,
-          "sj_active_now": 391,
+          "sj_active_now": 395,
           "sj_active_horizon": 373,
           "sj_expired": 0,
           "modes": {
@@ -1764,7 +1764,7 @@
           ],
           "lines": 11,
           "service_journeys": 231,
-          "sj_active_now": 207,
+          "sj_active_now": 225,
           "sj_active_horizon": 207,
           "sj_expired": 0,
           "modes": {
@@ -1806,7 +1806,7 @@
           ],
           "lines": 1,
           "service_journeys": 46,
-          "sj_active_now": 44,
+          "sj_active_now": 46,
           "sj_active_horizon": 44,
           "sj_expired": 0,
           "modes": {
@@ -1820,7 +1820,7 @@
           ],
           "lines": 25,
           "service_journeys": 291,
-          "sj_active_now": 291,
+          "sj_active_now": 284,
           "sj_active_horizon": 291,
           "sj_expired": 0,
           "modes": {
@@ -1874,7 +1874,7 @@
           ],
           "lines": 7,
           "service_journeys": 134,
-          "sj_active_now": 134,
+          "sj_active_now": 132,
           "sj_active_horizon": 134,
           "sj_expired": 0,
           "modes": {
@@ -1912,8 +1912,8 @@
           ],
           "lines": 5,
           "service_journeys": 73,
-          "sj_active_now": 72,
-          "sj_active_horizon": 72,
+          "sj_active_now": 73,
+          "sj_active_horizon": 73,
           "sj_expired": 0,
           "modes": {
             "bus": 5
@@ -1988,7 +1988,7 @@
           ],
           "lines": 187,
           "service_journeys": 3738,
-          "sj_active_now": 3462,
+          "sj_active_now": 3682,
           "sj_active_horizon": 3462,
           "sj_expired": 0,
           "modes": {
@@ -2042,7 +2042,7 @@
           ],
           "lines": 8,
           "service_journeys": 110,
-          "sj_active_now": 110,
+          "sj_active_now": 92,
           "sj_active_horizon": 110,
           "sj_expired": 0,
           "modes": {
@@ -2056,7 +2056,7 @@
           ],
           "lines": 21,
           "service_journeys": 856,
-          "sj_active_now": 798,
+          "sj_active_now": 851,
           "sj_active_horizon": 798,
           "sj_expired": 0,
           "modes": {
@@ -2266,7 +2266,7 @@
           ],
           "lines": 2,
           "service_journeys": 18,
-          "sj_active_now": 14,
+          "sj_active_now": 18,
           "sj_active_horizon": 14,
           "sj_expired": 0,
           "modes": {
@@ -2292,9 +2292,9 @@
           ],
           "lines": 297,
           "service_journeys": 35825,
-          "sj_active_now": 34790,
+          "sj_active_now": 32846,
           "sj_active_horizon": 33044,
-          "sj_expired": 619,
+          "sj_expired": 2384,
           "modes": {
             "bus": 296,
             "metro": 1
@@ -2319,7 +2319,7 @@
           ],
           "lines": 7,
           "service_journeys": 162,
-          "sj_active_now": 141,
+          "sj_active_now": 153,
           "sj_active_horizon": 141,
           "sj_expired": 0,
           "modes": {
@@ -2487,7 +2487,7 @@
           ],
           "lines": 4,
           "service_journeys": 44,
-          "sj_active_now": 44,
+          "sj_active_now": 40,
           "sj_active_horizon": 44,
           "sj_expired": 0,
           "modes": {
@@ -2563,7 +2563,7 @@
           ],
           "lines": 8,
           "service_journeys": 76,
-          "sj_active_now": 71,
+          "sj_active_now": 76,
           "sj_active_horizon": 71,
           "sj_expired": 0,
           "modes": {
@@ -2589,7 +2589,7 @@
           ],
           "lines": 1,
           "service_journeys": 24,
-          "sj_active_now": 24,
+          "sj_active_now": 22,
           "sj_active_horizon": 24,
           "sj_expired": 0,
           "modes": {
@@ -2703,7 +2703,7 @@
           ],
           "lines": 11,
           "service_journeys": 226,
-          "sj_active_now": 217,
+          "sj_active_now": 226,
           "sj_active_horizon": 217,
           "sj_expired": 0,
           "modes": {
@@ -2717,7 +2717,7 @@
           ],
           "lines": 7,
           "service_journeys": 146,
-          "sj_active_now": 146,
+          "sj_active_now": 144,
           "sj_active_horizon": 146,
           "sj_expired": 0,
           "modes": {
@@ -2769,7 +2769,7 @@
           ],
           "lines": 7,
           "service_journeys": 106,
-          "sj_active_now": 94,
+          "sj_active_now": 105,
           "sj_active_horizon": 94,
           "sj_expired": 0,
           "modes": {
@@ -2807,7 +2807,7 @@
           ],
           "lines": 8,
           "service_journeys": 156,
-          "sj_active_now": 156,
+          "sj_active_now": 154,
           "sj_active_horizon": 156,
           "sj_expired": 0,
           "modes": {
@@ -2821,7 +2821,7 @@
           ],
           "lines": 14,
           "service_journeys": 235,
-          "sj_active_now": 227,
+          "sj_active_now": 228,
           "sj_active_horizon": 227,
           "sj_expired": 0,
           "modes": {
@@ -2847,7 +2847,7 @@
           ],
           "lines": 32,
           "service_journeys": 1213,
-          "sj_active_now": 1213,
+          "sj_active_now": 1167,
           "sj_active_horizon": 1213,
           "sj_expired": 0,
           "modes": {
@@ -2900,7 +2900,7 @@
           ],
           "lines": 12,
           "service_journeys": 160,
-          "sj_active_now": 152,
+          "sj_active_now": 154,
           "sj_active_horizon": 152,
           "sj_expired": 0,
           "modes": {
@@ -2952,7 +2952,7 @@
           ],
           "lines": 16,
           "service_journeys": 88,
-          "sj_active_now": 84,
+          "sj_active_now": 83,
           "sj_active_horizon": 84,
           "sj_expired": 0,
           "modes": {
@@ -3102,7 +3102,7 @@
         "incoerenza livelli: STAC Autoticino ha 227 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: Trotta Bus ha 152 corse attive in L1 e nessuna in L2"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     }
   }
 }
