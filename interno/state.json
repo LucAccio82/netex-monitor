@@ -1421,11 +1421,11 @@
     }
   },
   "NUT-ITC1.LVL-1": {
-    "modification_time": "2026-12-01T07:52:27.154+00:00",
-    "file": "IT-CCISS-NeTEx_L1_ITC1_612010300_2026_12_01_08_50_54.xml.zip",
-    "sha256": "cb2528b991e0e5c10253eb056c9a6f7e4772c1b0972470a0165aef2a51b3e990",
+    "modification_time": "2026-12-02T07:59:25.949+00:00",
+    "file": "IT-CCISS-NeTEx_L1_ITC1_612020300_2026_12_02_08_57_35.xml.zip",
+    "sha256": "16d22e888fd9b85a67a63f674c5e2f4f9cd5ccb1f311ad17c6eb922e84f4aaf0",
     "last_status": "feed_warning",
-    "checked_at": "2026-12-02T03:16:26",
+    "checked_at": "2026-12-02T08:46:01",
     "transit_stats": null,
     "feed": {
       "ref_date": "2026-12-02",
@@ -1459,8 +1459,8 @@
     ],
     "warnings_date": "2026-12-02",
     "operator_stats": {
-      "file": "IT-CCISS-NeTEx_L1_ITC1_612010300_2026_12_01_08_50_54.xml.zip",
-      "seconds": 19,
+      "file": "IT-CCISS-NeTEx_L1_ITC1_612020300_2026_12_02_08_57_35.xml.zip",
+      "seconds": 26,
       "ref_date": "2026-12-02",
       "windows": {
         "now": [

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-02T03:00:09",
+  "run_at": "2026-12-02T08:16:10",
   "dry_run": false,
   "regions": [
     {
@@ -146,8 +146,8 @@
           "level": 1,
           "snapshot_id": "NUT-ITC1.LVL-1",
           "status": "feed_warning",
-          "remote_modification_time": "2026-12-01T07:52:27.154+00:00",
-          "remote_file": "IT-CCISS-NeTEx_L1_ITC1_612010300_2026_12_01_08_50_54.xml.zip",
+          "remote_modification_time": "2026-12-02T07:59:25.949+00:00",
+          "remote_file": "IT-CCISS-NeTEx_L1_ITC1_612020300_2026_12_02_08_57_35.xml.zip",
           "feed": {
             "ref_date": "2026-12-02",
             "windows": {
@@ -188,9 +188,10 @@
         {
           "level": 2,
           "snapshot_id": "NUT-ITC1.LVL-2",
-          "status": "feed_warning",
+          "status": "no_update",
           "remote_modification_time": "2026-12-01T08:47:44.949+00:00",
           "remote_file": "IT-CCISS-NeTEx_L2_ITC1_612010300_2026_12_01_09_45_57.xml.zip",
+          "current_file": "IT-CCISS-NeTEx_L2_ITC1_612010300_2026_12_01_09_45_57.xml.zip",
           "feed": {
             "ref_date": "2026-12-02",
             "windows": {
@@ -212,16 +213,17 @@
             "sj_expired_pct": 12.5,
             "operators_with_lines": 21
           },
-          "operators_attention": {},
-          "baseline_delta": {
-            "baseline": 45994,
-            "current": 39777,
-            "change_pct": -13.5
-          },
-          "warnings": [
-            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
-            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)"
-          ]
+          "transit_stats": {
+            "stops": 19378,
+            "patterns": 4763,
+            "constrained_transfers": 0,
+            "vertices": 2838011,
+            "edges": 7316650,
+            "patterns_removed": 873,
+            "patterns_total_in_feed": 5636,
+            "isolated_stops": 126,
+            "transfers": 332947
+          }
         }
       ]
     }
