@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-02T08:16:10",
+  "run_at": "2026-12-03T12:54:30",
   "dry_run": false,
   "regions": [
     {
@@ -126,104 +126,102 @@
         "incoerenza livelli: ACTP S.r.l. ha 13 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: Arenaways ha 28 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: Autolinee Acquesi ha 14 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Giachino S.r.l. ha 373 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Nuova Benese S.r.l. ha 207 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: Autolinee Giachino S.r.l. ha 388 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: Autolinee Nuova Benese S.r.l. ha 227 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: Autolinee Val Borbera ha 52 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Valle Pesio S.r.l. ha 44 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: BUS COMPANY ha 3,462 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: Autolinee Valle Pesio S.r.l. ha 46 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: BUS COMPANY ha 3,705 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: COAS ha 110 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Consorzio GrandaBus ha 798 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Giors S.r.l. ha 14 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: GUNETTO Autolinee S.r.l. ha 141 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Nuova S.A.A.R. S.r.l. ha 71 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: S.A.C. S.r.l. ha 217 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: SAV Autolinee S.r.l. ha 94 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: STAC Autoticino ha 227 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Trotta Bus ha 152 corse attive in L1 e nessuna in L2"
+        "incoerenza livelli: Consorzio GrandaBus ha 856 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: Giors S.r.l. ha 18 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: GUNETTO Autolinee S.r.l. ha 130 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: Nuova S.A.A.R. S.r.l. ha 76 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: S.A.C. S.r.l. ha 226 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: SAV Autolinee S.r.l. ha 106 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: STAC Autoticino ha 233 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: Trotta Bus ha 156 corse attive in L1 e nessuna in L2"
       ],
       "levels": [
         {
           "level": 1,
           "snapshot_id": "NUT-ITC1.LVL-1",
           "status": "feed_warning",
-          "remote_modification_time": "2026-12-02T07:59:25.949+00:00",
-          "remote_file": "IT-CCISS-NeTEx_L1_ITC1_612020300_2026_12_02_08_57_35.xml.zip",
+          "remote_modification_time": "2026-12-03T07:30:59.437+00:00",
+          "remote_file": "IT-CCISS-NeTEx_L1_ITC1_612030300_2026_12_03_08_28_10.xml.zip",
           "feed": {
-            "ref_date": "2026-12-02",
+            "ref_date": "2026-12-03",
             "windows": {
               "now": [
-                "2026-12-02",
-                "2026-12-08"
+                "2026-12-03",
+                "2026-12-09"
               ],
               "horizon": [
-                "2026-12-16",
-                "2026-12-22"
+                "2026-12-17",
+                "2026-12-23"
               ]
             },
             "lines": 1134,
-            "stop_places": 29995,
-            "service_journeys": 55295,
-            "sj_active_now": 46045,
-            "sj_active_horizon": 45794,
-            "sj_expired": 8215,
-            "sj_expired_pct": 14.9,
+            "stop_places": 29996,
+            "service_journeys": 71980,
+            "sj_active_now": 62980,
+            "sj_active_horizon": 47084,
+            "sj_expired": 5831,
+            "sj_expired_pct": 8.1,
             "operators_with_lines": 57
           },
           "operators_attention": {},
           "baseline_delta": {
             "baseline": 45994,
-            "current": 45794,
-            "change_pct": -0.4
+            "current": 47084,
+            "change_pct": 2.4
           },
           "warnings": [
-            "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
-            "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
-            "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
-            "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
-            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
-            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)",
-            "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-16 e 2026-12-22)"
+            "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)",
+            "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)",
+            "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)",
+            "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)",
+            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)",
+            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)",
+            "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)"
           ]
         },
         {
           "level": 2,
           "snapshot_id": "NUT-ITC1.LVL-2",
-          "status": "no_update",
-          "remote_modification_time": "2026-12-01T08:47:44.949+00:00",
-          "remote_file": "IT-CCISS-NeTEx_L2_ITC1_612010300_2026_12_01_09_45_57.xml.zip",
-          "current_file": "IT-CCISS-NeTEx_L2_ITC1_612010300_2026_12_01_09_45_57.xml.zip",
+          "status": "feed_warning",
+          "remote_modification_time": "2026-12-03T08:17:08.414+00:00",
+          "remote_file": "IT-CCISS-NeTEx_L2_ITC1_612030300_2026_12_03_09_13_55.xml.zip",
           "feed": {
-            "ref_date": "2026-12-02",
+            "ref_date": "2026-12-03",
             "windows": {
               "now": [
-                "2026-12-02",
-                "2026-12-08"
+                "2026-12-03",
+                "2026-12-09"
               ],
               "horizon": [
-                "2026-12-16",
-                "2026-12-22"
+                "2026-12-17",
+                "2026-12-23"
               ]
             },
             "lines": 611,
-            "stop_places": 19351,
-            "service_journeys": 46389,
-            "sj_active_now": 39687,
-            "sj_active_horizon": 39777,
-            "sj_expired": 5788,
-            "sj_expired_pct": 12.5,
+            "stop_places": 19352,
+            "service_journeys": 63074,
+            "sj_active_now": 56622,
+            "sj_active_horizon": 40700,
+            "sj_expired": 3404,
+            "sj_expired_pct": 5.4,
             "operators_with_lines": 21
           },
-          "transit_stats": {
-            "stops": 19378,
-            "patterns": 4763,
-            "constrained_transfers": 0,
-            "vertices": 2838011,
-            "edges": 7316650,
-            "patterns_removed": 873,
-            "patterns_total_in_feed": 5636,
-            "isolated_stops": 126,
-            "transfers": 332947
-          }
+          "operators_attention": {},
+          "baseline_delta": {
+            "baseline": 45994,
+            "current": 40700,
+            "change_pct": -11.5
+          },
+          "warnings": [
+            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)",
+            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)"
+          ]
         }
       ]
     }
