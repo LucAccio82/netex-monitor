@@ -1,6 +1,6 @@
 # Report monitoraggio NeTEx
 
-Ultimo controllo: **2026-12-03 12:54:30**  ·  generato il 03/12/2026 13:55
+Ultimo controllo: **2026-12-04 15:02:19**  ·  generato il 04/12/2026 16:59
 
 *Corse attive a 2-3 settimane* = corse con almeno un giorno di servizio tra il 14° e il 20° giorno dalla data dell'analisi. La *baseline* è il valore del feed più completo conosciuto per la regione.
 
@@ -8,10 +8,10 @@ Ultimo controllo: **2026-12-03 12:54:30**  ·  generato il 03/12/2026 13:55
 
 | Regione | Livello | Versione | Ultimo esito | Operatori | Corse | Attive 7 gg | Attive 2-3 sett. | vs baseline | Scadute | Analisi del |
 |---|---|---|---|--:|--:|--:|--:|--:|--:|---|
-| Campania | L1 | 01/11/2026 | nessuna novità | 9 | 74.828 | 60.854 | 55.139 | +0% | 15% | 17/11 |
+| Campania | L1 | 04/12/2026 | ⚠️ avvisi | 9 | 66.254 | 61.413 | 32.834 | -40% | 2% | 04/12 |
 | Campania | L2 | 30/10/2026 | nessuna novità | 3 | 13.885 | 3.024 | 3.024 | -95% | 78% | 17/11 |
-| Piemonte | L1 | 03/12/2026 | ⚠️ avvisi | 57 | 71.980 | 62.980 | 47.084 | +2% | 8% | 03/12 |
-| Piemonte | L2 | 03/12/2026 | ⚠️ avvisi | 21 | 63.074 | 56.622 | 40.700 | -12% | 5% | 03/12 |
+| Piemonte | L1 | 04/12/2026 | ❌ errore | 57 | 71.980 | 62.980 | 47.084 | +2% | 8% | 03/12 |
+| Piemonte | L2 | 04/12/2026 | ⚠️ avvisi | 21 | 63.006 | 56.504 | 40.580 | -12% | 6% | 04/12 |
 
 Baseline: Campania **55.139** (L1, 01/11/2026), Piemonte **45.994** (L1, 17/11/2026)
 
@@ -21,22 +21,27 @@ Ultimi avvisi noti per ciascun livello (si aggiornano quando esce una nuova vers
 
 ### Campania
 
-**Livello 1** (versione del 01/11/2026, analisi del 2026-11-17):
-- orari in scadenza: BA0007 ha 2,075 corse attive nei prossimi giorni ma 0 tra 2026-12-01 e 2026-12-07
-- orari in scadenza: BUSITALIA CAMPANIA ha 3,710 corse attive nei prossimi giorni ma 0 tra 2026-12-01 e 2026-12-07
+**Livello 1** (versione del 04/12/2026, analisi del 2026-12-04):
+- operatore AIR CAMPANIA: corse attive 4,977 -> 0 (-100.0%), linee 196 -> 196
+- operatore AZIENDA NAPOLETANA MOBILITÀ: corse attive 24,355 -> 0 (-100.0%), linee 145 -> 145
+- operatore TRENITALIA: corse attive 2,311 -> 0 (-100.0%), linee 5 -> 5
+- orari in scadenza: AIR CAMPANIA ha 4,977 corse attive nei prossimi giorni ma 0 tra 2026-12-18 e 2026-12-24
+- orari in scadenza: AZIENDA NAPOLETANA MOBILITÀ ha 24,355 corse attive nei prossimi giorni ma 0 tra 2026-12-18 e 2026-12-24
+- orari in scadenza: TRENITALIA ha 2,314 corse attive nei prossimi giorni ma 0 tra 2026-12-18 e 2026-12-24
+- contenuto: 32,834 corse attive a 2-3 settimane vs baseline 55,139 (-40%)
 
 **Livello 2** (versione del 30/10/2026, analisi del 2026-11-17):
 - orari scaduti: 10,856 corse su 13,885 (78%) non hanno piu' giorni di servizio
 - operatore senza servizio attivo: BA0007 (28 linee, 2,197 corse, 2,197 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-01 e 2026-12-07)
 - contenuto: 3,024 corse attive a 2-3 settimane vs baseline 55,139 (-94%)
 
-**Coerenza L1 ⊆ L2** (verifica del 2026-11-17):
+**Coerenza L1 ⊆ L2** (verifica del 2026-12-04):
 - incoerenza livelli: A.T.C. AZIENDA TRASPORTI CAMPANI S.R.L. ha 117 corse attive in L1 e nessuna in L2
-- incoerenza livelli: AIR CAMPANIA ha 4,977 corse attive in L1 e nessuna in L2
 - incoerenza livelli: ALILAURO ha 13,898 corse attive in L1 e nessuna in L2
-- incoerenza livelli: AZIENDA NAPOLETANA MOBILITÀ ha 24,355 corse attive in L1 e nessuna in L2
+- incoerenza livelli: BUSITALIA CAMPANIA ha 4,962 corse attive in L1 e nessuna in L2
 - incoerenza livelli: CO.SA.T. SOCIETÀ CONSORTILE A R. L. ha 1,051 corse attive in L1 e nessuna in L2
-- incoerenza livelli: ENTE  AUTONOMO VOLTURNO ha 8,430 corse attive in L1 e solo 713 in L2 (-92%)
+- incoerenza livelli: ENTE  AUTONOMO VOLTURNO ha 10,752 corse attive in L1 e solo 713 in L2 (-93%)
+- incoerenza livelli: SICUREZZA TRASPORTI AUTOLINEE SITA SUD SRL ha 2,054 corse attive in L1 e nessuna in L2
 
 ### Piemonte
 
@@ -49,9 +54,9 @@ Ultimi avvisi noti per ciascun livello (si aggiornano quando esce una nuova vers
 - operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)
 - operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)
 
-**Livello 2** (versione del 03/12/2026, analisi del 2026-12-03):
-- operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)
-- operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-17 e 2026-12-23)
+**Livello 2** (versione del 04/12/2026, analisi del 2026-12-04):
+- operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-18 e 2026-12-24)
+- operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-18 e 2026-12-24)
 
 **Coerenza L1 ⊆ L2** (verifica del 2026-12-03):
 - incoerenza livelli: ACTP S.r.l. ha 13 corse attive in L1 e nessuna in L2
