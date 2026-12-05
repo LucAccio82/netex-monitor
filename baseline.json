@@ -2,11 +2,11 @@
   "NUT-ITF3": {
     "region": "Campania",
     "metric": "sj_active_horizon",
-    "value": 55139,
+    "value": 67212,
     "level": "LVL-1",
-    "file": "IT-CCISS-NeTEx_L1_ITF3_611010300_2026_11_01_07_46_19.xml.zip",
-    "set_at": "2026-11-17T11:00:06",
-    "set_by": "migrazione 17/11 (L1 del 01/11, il feed piu' completo)",
+    "file": "IT-CCISS-NeTEx_L1_ITF3_612050300_2026_12_05_08_36_10.xml.zip",
+    "set_at": "2026-12-05T15:48:51",
+    "set_by": "auto (crescita oltre soglia)",
     "legacy_otp": {
       "region": "Campania",
       "stops": 21412,
