@@ -1803,3 +1803,10 @@ RuntimeError: download fallito dopo 3 tentativi: OSError: download incompleto: r
 2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: STAC Autoticino ha 222 corse attive in L1 e nessuna in L2
 2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Trotta Bus ha 142 corse attive in L1 e nessuna in L2
 2026-12-06 15:54:31,251 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:feed_warning,L2:feed_warning ===
+2026-12-06 18:53:09,094 INFO === avvio controllo (dry_run=False, force=False) ===
+2026-12-06 18:53:10,311 INFO API ok: 52 snapshot
+2026-12-06 18:53:10,311 INFO [NUT-ITF3.LVL-1] remoto: 2026-12-05T07:37:49.241+00:00 (IT-CCISS-NeTEx_L1_ITF3_612050300_2026_12_05_08_36_10.xml.zip) | noto: 2026-12-05T07:37:49.241+00:00
+2026-12-06 18:53:10,311 INFO [NUT-ITF3.LVL-2] remoto: 2026-10-30T07:21:18.147+00:00 (IT-CCISS-NeTEx_L2_ITF3_610300300_2026_10_30_08_21_04.xml.zip) | noto: 2026-10-30T07:21:18.147+00:00
+2026-12-06 18:53:10,312 INFO [NUT-ITC1.LVL-1] remoto: 2026-12-06T07:34:14.762+00:00 (IT-CCISS-NeTEx_L1_ITC1_612060301_2026_12_06_08_32_17.xml.zip) | noto: 2026-12-06T07:34:14.762+00:00
+2026-12-06 18:53:10,312 INFO [NUT-ITC1.LVL-2] remoto: 2026-12-06T08:03:57.858+00:00 (IT-CCISS-NeTEx_L2_ITC1_612060301_2026_12_06_09_01_58.xml.zip) | noto: 2026-12-06T08:03:57.858+00:00
+2026-12-06 18:53:10,317 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:no_update,L2:no_update ===

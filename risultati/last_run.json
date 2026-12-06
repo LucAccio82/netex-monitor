@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-06T15:48:31",
+  "run_at": "2026-12-06T18:53:09",
   "dry_run": false,
   "regions": [
     {
@@ -122,32 +122,15 @@
         }
       },
       "notes": [],
-      "consistency_warnings": [
-        "incoerenza livelli: ACTP S.r.l. ha 13 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Arenaways ha 28 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Acquesi ha 14 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Giachino S.r.l. ha 365 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Nuova Benese S.r.l. ha 203 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Val Borbera ha 50 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Valle Pesio S.r.l. ha 46 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: BUS COMPANY ha 3,428 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: COAS ha 102 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Consorzio GrandaBus ha 806 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Giors S.r.l. ha 18 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: GUNETTO Autolinee S.r.l. ha 131 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Nuova S.A.A.R. S.r.l. ha 73 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: S.A.C. S.r.l. ha 217 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: SAV Autolinee S.r.l. ha 99 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: STAC Autoticino ha 222 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Trotta Bus ha 142 corse attive in L1 e nessuna in L2"
-      ],
+      "consistency_warnings": [],
       "levels": [
         {
           "level": 1,
           "snapshot_id": "NUT-ITC1.LVL-1",
-          "status": "feed_warning",
+          "status": "no_update",
           "remote_modification_time": "2026-12-06T07:34:14.762+00:00",
           "remote_file": "IT-CCISS-NeTEx_L1_ITC1_612060301_2026_12_06_08_32_17.xml.zip",
+          "current_file": "IT-CCISS-NeTEx_L1_ITC1_612060301_2026_12_06_08_32_17.xml.zip",
           "feed": {
             "ref_date": "2026-12-06",
             "windows": {
@@ -169,31 +152,15 @@
             "sj_expired_pct": 8.0,
             "operators_with_lines": 57
           },
-          "operators_attention": {},
-          "baseline_delta": {
-            "baseline": 45994,
-            "current": 35665,
-            "change_pct": -22.5
-          },
-          "warnings": [
-            "orari in scadenza: BELLANDO TOURS ha 73 corse attive nei prossimi giorni ma 21 tra 2026-12-20 e 2026-12-26",
-            "orari in scadenza: Gruppo Torinese Trasporti ha 49,730 corse attive nei prossimi giorni ma 23,681 tra 2026-12-20 e 2026-12-26",
-            "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-            "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-            "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-            "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-            "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-            "contenuto: 35,665 corse attive a 2-3 settimane vs baseline 45,994 (-22%)"
-          ]
+          "transit_stats": null
         },
         {
           "level": 2,
           "snapshot_id": "NUT-ITC1.LVL-2",
-          "status": "feed_warning",
+          "status": "no_update",
           "remote_modification_time": "2026-12-06T08:03:57.858+00:00",
           "remote_file": "IT-CCISS-NeTEx_L2_ITC1_612060301_2026_12_06_09_01_58.xml.zip",
+          "current_file": "IT-CCISS-NeTEx_L2_ITC1_612060301_2026_12_06_09_01_58.xml.zip",
           "feed": {
             "ref_date": "2026-12-06",
             "windows": {
@@ -215,19 +182,17 @@
             "sj_expired_pct": 5.4,
             "operators_with_lines": 21
           },
-          "operators_attention": {},
-          "baseline_delta": {
-            "baseline": 45994,
-            "current": 29708,
-            "change_pct": -35.4
-          },
-          "warnings": [
-            "orari in scadenza: BELLANDO TOURS ha 73 corse attive nei prossimi giorni ma 21 tra 2026-12-20 e 2026-12-26",
-            "orari in scadenza: Gruppo Torinese Trasporti ha 49,730 corse attive nei prossimi giorni ma 23,681 tra 2026-12-20 e 2026-12-26",
-            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-            "contenuto: 29,708 corse attive a 2-3 settimane vs baseline 45,994 (-35%)"
-          ]
+          "transit_stats": {
+            "stops": 19378,
+            "patterns": 4763,
+            "constrained_transfers": 0,
+            "vertices": 2838011,
+            "edges": 7316650,
+            "patterns_removed": 873,
+            "patterns_total_in_feed": 5636,
+            "isolated_stops": 126,
+            "transfers": 332947
+          }
         }
       ]
     }
