@@ -1723,3 +1723,83 @@ RuntimeError: download fallito dopo 3 tentativi: OSError: download incompleto: r
 2026-12-05 18:58:09,572 INFO [NUT-ITC1.LVL-1] remoto: 2026-12-05T07:48:49.647+00:00 (IT-CCISS-NeTEx_L1_ITC1_612050300_2026_12_05_08_46_46.xml.zip) | noto: 2026-12-05T07:48:49.647+00:00
 2026-12-05 18:58:09,572 INFO [NUT-ITC1.LVL-2] remoto: 2026-12-05T08:35:49.983+00:00 (IT-CCISS-NeTEx_L2_ITC1_612050300_2026_12_05_09_34_10.xml.zip) | noto: 2026-12-05T08:35:49.983+00:00
 2026-12-05 18:58:09,577 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:no_update,L2:no_update ===
+2026-12-06 15:48:31,654 INFO === avvio controllo (dry_run=False, force=False) ===
+2026-12-06 15:48:33,427 INFO API ok: 52 snapshot
+2026-12-06 15:48:33,427 INFO [NUT-ITF3.LVL-1] remoto: 2026-12-05T07:37:49.241+00:00 (IT-CCISS-NeTEx_L1_ITF3_612050300_2026_12_05_08_36_10.xml.zip) | noto: 2026-12-05T07:37:49.241+00:00
+2026-12-06 15:48:33,427 INFO [NUT-ITF3.LVL-2] remoto: 2026-10-30T07:21:18.147+00:00 (IT-CCISS-NeTEx_L2_ITF3_610300300_2026_10_30_08_21_04.xml.zip) | noto: 2026-10-30T07:21:18.147+00:00
+2026-12-06 15:48:33,428 INFO [NUT-ITC1.LVL-1] remoto: 2026-12-06T07:34:14.762+00:00 (IT-CCISS-NeTEx_L1_ITC1_612060301_2026_12_06_08_32_17.xml.zip) | noto: 2026-12-05T07:48:49.647+00:00
+2026-12-06 15:48:33,428 INFO [NUT-ITC1.LVL-1] download https://www.cciss.it/nap/public/api/export/612060301/IT-CCISS-NeTEx_L1_ITC1_612060301_2026_12_06_08_32_17.xml.zip -> /home/runner/work/netex-monitor/netex-monitor/work/PIEMONTE/IT-CCISS-NeTEx_L1_ITC1_612060301_2026_12_06_08_32_17.xml.zip
+2026-12-06 15:48:33,428 INFO [NUT-ITC1.LVL-1] tentativo di download 1/3 (stallo max 90 s, durata max 3600 s)
+2026-12-06 15:48:33,428 INFO [NUT-ITC1.LVL-1] connessione in corso...
+2026-12-06 15:48:39,945 INFO [NUT-ITC1.LVL-1] risposta HTTP 200 dopo 6.5 s | Content-Length=54.4 MB | Content-Type=application/zip
+2026-12-06 15:48:51,812 INFO [NUT-ITC1.LVL-1] scaricati 5.0 / 54.4 MB in 18 s (0.27 MB/s)
+2026-12-06 15:49:03,181 INFO [NUT-ITC1.LVL-1] scaricati 10.0 / 54.4 MB in 30 s (0.34 MB/s)
+2026-12-06 15:49:14,544 INFO [NUT-ITC1.LVL-1] scaricati 15.0 / 54.4 MB in 41 s (0.36 MB/s)
+2026-12-06 15:49:25,942 INFO [NUT-ITC1.LVL-1] scaricati 20.0 / 54.4 MB in 53 s (0.38 MB/s)
+2026-12-06 15:49:37,330 INFO [NUT-ITC1.LVL-1] scaricati 25.0 / 54.4 MB in 64 s (0.39 MB/s)
+2026-12-06 15:49:48,723 INFO [NUT-ITC1.LVL-1] scaricati 30.0 / 54.4 MB in 75 s (0.40 MB/s)
+2026-12-06 15:50:00,132 INFO [NUT-ITC1.LVL-1] scaricati 35.0 / 54.4 MB in 87 s (0.40 MB/s)
+2026-12-06 15:50:11,554 INFO [NUT-ITC1.LVL-1] scaricati 40.0 / 54.4 MB in 98 s (0.41 MB/s)
+2026-12-06 15:50:22,984 INFO [NUT-ITC1.LVL-1] scaricati 45.0 / 54.4 MB in 110 s (0.41 MB/s)
+2026-12-06 15:50:34,396 INFO [NUT-ITC1.LVL-1] scaricati 50.0 / 54.4 MB in 121 s (0.41 MB/s)
+2026-12-06 15:50:44,406 INFO [NUT-ITC1.LVL-1] trasferimento chiuso: 54.4 MB in 131 s
+2026-12-06 15:50:44,406 INFO [NUT-ITC1.LVL-1] download completato (54.4 MB), hash verificato
+2026-12-06 15:51:02,440 INFO [NUT-ITC1.LVL-1] analisi feed: 57 operatori con linee, 1,133 linee, 72,510 corse (62,857 attive 7gg, 35,665 attive 2026-12-20..2026-12-26, 8.0% scadute) in 18 s
+2026-12-06 15:51:02,441 WARNING [NUT-ITC1.LVL-1] orari in scadenza: BELLANDO TOURS ha 73 corse attive nei prossimi giorni ma 21 tra 2026-12-20 e 2026-12-26
+2026-12-06 15:51:02,441 WARNING [NUT-ITC1.LVL-1] orari in scadenza: Gruppo Torinese Trasporti ha 49,730 corse attive nei prossimi giorni ma 23,681 tra 2026-12-20 e 2026-12-26
+2026-12-06 15:51:02,441 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+2026-12-06 15:51:02,441 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+2026-12-06 15:51:02,441 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+2026-12-06 15:51:02,441 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+2026-12-06 15:51:02,441 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+2026-12-06 15:51:02,441 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+2026-12-06 15:51:02,441 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+2026-12-06 15:51:02,441 INFO [NUT-ITC1.LVL-2] remoto: 2026-12-06T08:03:57.858+00:00 (IT-CCISS-NeTEx_L2_ITC1_612060301_2026_12_06_09_01_58.xml.zip) | noto: 2026-12-05T08:35:49.983+00:00
+2026-12-06 15:51:02,441 INFO [NUT-ITC1.LVL-2] download https://www.cciss.it/nap/public/api/export/612060301/IT-CCISS-NeTEx_L2_ITC1_612060301_2026_12_06_09_01_58.xml.zip -> /home/runner/work/netex-monitor/netex-monitor/work/PIEMONTE/IT-CCISS-NeTEx_L2_ITC1_612060301_2026_12_06_09_01_58.xml.zip
+2026-12-06 15:51:02,441 INFO [NUT-ITC1.LVL-2] tentativo di download 1/3 (stallo max 90 s, durata max 3600 s)
+2026-12-06 15:51:02,441 INFO [NUT-ITC1.LVL-2] connessione in corso...
+2026-12-06 15:51:08,876 INFO [NUT-ITC1.LVL-2] risposta HTTP 200 dopo 6.4 s | Content-Length=53.2 MB | Content-Type=application/zip
+2026-12-06 15:51:20,946 INFO [NUT-ITC1.LVL-2] scaricati 5.0 / 53.2 MB in 19 s (0.27 MB/s)
+2026-12-06 15:51:32,601 INFO [NUT-ITC1.LVL-2] scaricati 10.0 / 53.2 MB in 30 s (0.33 MB/s)
+2026-12-06 15:51:39,472 WARNING [NUT-ITC1.LVL-2] tentativo 1 fallito dopo 12.9 MB: OSError: download incompleto: ricevuti 12913619 byte su 53154487
+2026-12-06 15:51:39,474 INFO [NUT-ITC1.LVL-2] nuovo tentativo tra 30 s
+2026-12-06 15:52:09,474 INFO [NUT-ITC1.LVL-2] tentativo di download 2/3 (stallo max 90 s, durata max 3600 s)
+2026-12-06 15:52:09,474 INFO [NUT-ITC1.LVL-2] connessione in corso...
+2026-12-06 15:52:10,845 INFO [NUT-ITC1.LVL-2] risposta HTTP 200 dopo 1.4 s | Content-Length=53.2 MB | Content-Type=application/zip
+2026-12-06 15:52:22,438 INFO [NUT-ITC1.LVL-2] scaricati 5.0 / 53.2 MB in 13 s (0.39 MB/s)
+2026-12-06 15:52:34,029 INFO [NUT-ITC1.LVL-2] scaricati 10.0 / 53.2 MB in 25 s (0.41 MB/s)
+2026-12-06 15:52:45,613 INFO [NUT-ITC1.LVL-2] scaricati 15.0 / 53.2 MB in 36 s (0.42 MB/s)
+2026-12-06 15:52:57,198 INFO [NUT-ITC1.LVL-2] scaricati 20.0 / 53.2 MB in 48 s (0.42 MB/s)
+2026-12-06 15:53:08,672 INFO [NUT-ITC1.LVL-2] scaricati 25.0 / 53.2 MB in 59 s (0.42 MB/s)
+2026-12-06 15:53:20,264 INFO [NUT-ITC1.LVL-2] scaricati 30.0 / 53.2 MB in 71 s (0.42 MB/s)
+2026-12-06 15:53:31,794 INFO [NUT-ITC1.LVL-2] scaricati 35.0 / 53.2 MB in 82 s (0.43 MB/s)
+2026-12-06 15:53:43,320 INFO [NUT-ITC1.LVL-2] scaricati 40.0 / 53.2 MB in 94 s (0.43 MB/s)
+2026-12-06 15:53:54,887 INFO [NUT-ITC1.LVL-2] scaricati 45.0 / 53.2 MB in 105 s (0.43 MB/s)
+2026-12-06 15:54:06,420 INFO [NUT-ITC1.LVL-2] scaricati 50.0 / 53.2 MB in 117 s (0.43 MB/s)
+2026-12-06 15:54:13,690 INFO [NUT-ITC1.LVL-2] trasferimento chiuso: 53.2 MB in 124 s
+2026-12-06 15:54:13,690 INFO [NUT-ITC1.LVL-2] download completato (53.2 MB), hash verificato
+2026-12-06 15:54:31,238 INFO [NUT-ITC1.LVL-2] analisi feed: 21 operatori con linee, 610 linee, 63,604 corse (56,499 attive 7gg, 29,708 attive 2026-12-20..2026-12-26, 5.4% scadute) in 17 s
+2026-12-06 15:54:31,239 WARNING [NUT-ITC1.LVL-2] orari in scadenza: BELLANDO TOURS ha 73 corse attive nei prossimi giorni ma 21 tra 2026-12-20 e 2026-12-26
+2026-12-06 15:54:31,239 WARNING [NUT-ITC1.LVL-2] orari in scadenza: Gruppo Torinese Trasporti ha 49,730 corse attive nei prossimi giorni ma 23,681 tra 2026-12-20 e 2026-12-26
+2026-12-06 15:54:31,239 WARNING [NUT-ITC1.LVL-2] operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+2026-12-06 15:54:31,239 WARNING [NUT-ITC1.LVL-2] operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+2026-12-06 15:54:31,239 WARNING [NUT-ITC1.LVL-1] contenuto: 35,665 corse attive a 2-3 settimane vs baseline 45,994 (-22%)
+2026-12-06 15:54:31,239 WARNING [NUT-ITC1.LVL-2] contenuto: 29,708 corse attive a 2-3 settimane vs baseline 45,994 (-35%)
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: ACTP S.r.l. ha 13 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Arenaways ha 28 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Autolinee Acquesi ha 14 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Autolinee Giachino S.r.l. ha 365 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Autolinee Nuova Benese S.r.l. ha 203 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Autolinee Val Borbera ha 50 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Autolinee Valle Pesio S.r.l. ha 46 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: BUS COMPANY ha 3,428 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: COAS ha 102 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Consorzio GrandaBus ha 806 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Giors S.r.l. ha 18 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: GUNETTO Autolinee S.r.l. ha 131 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Nuova S.A.A.R. S.r.l. ha 73 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: S.A.C. S.r.l. ha 217 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: SAV Autolinee S.r.l. ha 99 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: STAC Autoticino ha 222 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,245 WARNING [NUT-ITC1] incoerenza livelli: Trotta Bus ha 142 corse attive in L1 e nessuna in L2
+2026-12-06 15:54:31,251 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:feed_warning,L2:feed_warning ===

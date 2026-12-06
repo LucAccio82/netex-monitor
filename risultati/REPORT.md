@@ -1,6 +1,6 @@
 # Report monitoraggio NeTEx
 
-Ultimo controllo: **2026-12-05 18:58:08**  ·  generato il 05/12/2026 18:58
+Ultimo controllo: **2026-12-06 15:48:31**  ·  generato il 06/12/2026 15:54
 
 *Corse attive a 2-3 settimane* = corse con almeno un giorno di servizio tra il 14° e il 20° giorno dalla data dell'analisi. La *baseline* è il valore del feed più completo conosciuto per la regione.
 
@@ -10,8 +10,8 @@ Ultimo controllo: **2026-12-05 18:58:08**  ·  generato il 05/12/2026 18:58
 |---|---|---|---|--:|--:|--:|--:|--:|--:|---|
 | Campania | L1 | 05/12/2026 | nessuna novità | 9 | 76.853 | 71.871 | 67.212 | +0% | 1% | 05/12 |
 | Campania | L2 | 30/10/2026 | nessuna novità | 3 | 13.885 | 3.024 | 3.024 | -96% | 78% | 17/11 |
-| Piemonte | L1 | 05/12/2026 | nessuna novità | 57 | 71.912 | 62.858 | 46.550 | +1% | 8% | 05/12 |
-| Piemonte | L2 | 05/12/2026 | nessuna novità | 21 | 63.006 | 56.500 | 40.214 | -13% | 6% | 05/12 |
+| Piemonte | L1 | 06/12/2026 | ⚠️ avvisi | 57 | 72.510 | 62.857 | 35.665 | -22% | 8% | 06/12 |
+| Piemonte | L2 | 06/12/2026 | ⚠️ avvisi | 21 | 63.604 | 56.499 | 29.708 | -35% | 5% | 06/12 |
 
 Baseline: Campania **67.212** (L1, 05/12/2026), Piemonte **45.994** (L1, 17/11/2026)
 
@@ -42,41 +42,43 @@ Ultimi avvisi noti per ciascun livello (si aggiornano quando esce una nuova vers
 
 ### Piemonte
 
-**Livello 1** (versione del 05/12/2026, analisi del 2026-12-05):
-- operatore BELLANDO TOURS: corse attive 48 -> 24 (-50.0%), linee 5 -> 5
-- orari in scadenza: BELLANDO TOURS ha 73 corse attive nei prossimi giorni ma 24 tra 2026-12-19 e 2026-12-25
-- operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-19 e 2026-12-25)
-- operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-19 e 2026-12-25)
-- operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-19 e 2026-12-25)
-- operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-19 e 2026-12-25)
-- operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-19 e 2026-12-25)
-- operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-19 e 2026-12-25)
-- operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-19 e 2026-12-25)
+**Livello 1** (versione del 06/12/2026, analisi del 2026-12-06):
+- orari in scadenza: BELLANDO TOURS ha 73 corse attive nei prossimi giorni ma 21 tra 2026-12-20 e 2026-12-26
+- orari in scadenza: Gruppo Torinese Trasporti ha 49,730 corse attive nei prossimi giorni ma 23,681 tra 2026-12-20 e 2026-12-26
+- operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+- operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+- operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+- operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+- operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+- operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+- operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+- contenuto: 35,665 corse attive a 2-3 settimane vs baseline 45,994 (-22%)
 
-**Livello 2** (versione del 05/12/2026, analisi del 2026-12-05):
-- operatore BELLANDO TOURS: corse attive 48 -> 24 (-50.0%), linee 5 -> 5
-- orari in scadenza: BELLANDO TOURS ha 73 corse attive nei prossimi giorni ma 24 tra 2026-12-19 e 2026-12-25
-- operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-19 e 2026-12-25)
-- operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-19 e 2026-12-25)
+**Livello 2** (versione del 06/12/2026, analisi del 2026-12-06):
+- orari in scadenza: BELLANDO TOURS ha 73 corse attive nei prossimi giorni ma 21 tra 2026-12-20 e 2026-12-26
+- orari in scadenza: Gruppo Torinese Trasporti ha 49,730 corse attive nei prossimi giorni ma 23,681 tra 2026-12-20 e 2026-12-26
+- operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+- operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)
+- contenuto: 29,708 corse attive a 2-3 settimane vs baseline 45,994 (-35%)
 
-**Coerenza L1 ⊆ L2** (verifica del 2026-12-05):
+**Coerenza L1 ⊆ L2** (verifica del 2026-12-06):
 - incoerenza livelli: ACTP S.r.l. ha 13 corse attive in L1 e nessuna in L2
 - incoerenza livelli: Arenaways ha 28 corse attive in L1 e nessuna in L2
 - incoerenza livelli: Autolinee Acquesi ha 14 corse attive in L1 e nessuna in L2
-- incoerenza livelli: Autolinee Giachino S.r.l. ha 376 corse attive in L1 e nessuna in L2
-- incoerenza livelli: Autolinee Nuova Benese S.r.l. ha 227 corse attive in L1 e nessuna in L2
-- incoerenza livelli: Autolinee Val Borbera ha 52 corse attive in L1 e nessuna in L2
+- incoerenza livelli: Autolinee Giachino S.r.l. ha 365 corse attive in L1 e nessuna in L2
+- incoerenza livelli: Autolinee Nuova Benese S.r.l. ha 203 corse attive in L1 e nessuna in L2
+- incoerenza livelli: Autolinee Val Borbera ha 50 corse attive in L1 e nessuna in L2
 - incoerenza livelli: Autolinee Valle Pesio S.r.l. ha 46 corse attive in L1 e nessuna in L2
-- incoerenza livelli: BUS COMPANY ha 3,683 corse attive in L1 e nessuna in L2
+- incoerenza livelli: BUS COMPANY ha 3,428 corse attive in L1 e nessuna in L2
 - incoerenza livelli: COAS ha 102 corse attive in L1 e nessuna in L2
-- incoerenza livelli: Consorzio GrandaBus ha 856 corse attive in L1 e nessuna in L2
+- incoerenza livelli: Consorzio GrandaBus ha 806 corse attive in L1 e nessuna in L2
 - incoerenza livelli: Giors S.r.l. ha 18 corse attive in L1 e nessuna in L2
-- incoerenza livelli: GUNETTO Autolinee S.r.l. ha 134 corse attive in L1 e nessuna in L2
-- incoerenza livelli: Nuova S.A.A.R. S.r.l. ha 76 corse attive in L1 e nessuna in L2
-- incoerenza livelli: S.A.C. S.r.l. ha 226 corse attive in L1 e nessuna in L2
-- incoerenza livelli: SAV Autolinee S.r.l. ha 102 corse attive in L1 e nessuna in L2
-- incoerenza livelli: STAC Autoticino ha 232 corse attive in L1 e nessuna in L2
-- incoerenza livelli: Trotta Bus ha 151 corse attive in L1 e nessuna in L2
+- incoerenza livelli: GUNETTO Autolinee S.r.l. ha 131 corse attive in L1 e nessuna in L2
+- incoerenza livelli: Nuova S.A.A.R. S.r.l. ha 73 corse attive in L1 e nessuna in L2
+- incoerenza livelli: S.A.C. S.r.l. ha 217 corse attive in L1 e nessuna in L2
+- incoerenza livelli: SAV Autolinee S.r.l. ha 99 corse attive in L1 e nessuna in L2
+- incoerenza livelli: STAC Autoticino ha 222 corse attive in L1 e nessuna in L2
+- incoerenza livelli: Trotta Bus ha 142 corse attive in L1 e nessuna in L2
 
 ## Andamento
 
