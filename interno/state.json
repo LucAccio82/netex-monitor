@@ -162,11 +162,11 @@
     }
   },
   "NUT-ITC1.LVL-2": {
-    "modification_time": "2026-12-06T08:03:57.858+00:00",
-    "file": "IT-CCISS-NeTEx_L2_ITC1_612060301_2026_12_06_09_01_58.xml.zip",
-    "sha256": "2c1fa91a7acbdcd27b29910b8805684d58c65a7581be09344c3eed74e02c36f5",
+    "modification_time": "2026-12-07T08:13:42.947+00:00",
+    "file": "IT-CCISS-NeTEx_L2_ITC1_612070300_2026_12_07_09_10_33.xml.zip",
+    "sha256": "2083196afd3814f3e4f4778e00237e539853d7ba980451ba25f77ef767d40b7c",
     "last_status": "feed_warning",
-    "checked_at": "2026-12-06T15:54:31",
+    "checked_at": "2026-12-07T20:13:34",
     "transit_stats": {
       "stops": 19378,
       "patterns": 4763,
@@ -179,58 +179,57 @@
       "transfers": 332947
     },
     "feed": {
-      "ref_date": "2026-12-06",
+      "ref_date": "2026-12-07",
       "windows": {
         "now": [
-          "2026-12-06",
-          "2026-12-12"
+          "2026-12-07",
+          "2026-12-13"
         ],
         "horizon": [
-          "2026-12-20",
-          "2026-12-26"
+          "2026-12-21",
+          "2026-12-27"
         ]
       },
       "lines": 610,
       "stop_places": 19351,
-      "service_journeys": 63604,
-      "sj_active_now": 56499,
-      "sj_active_horizon": 29708,
-      "sj_expired": 3404,
-      "sj_expired_pct": 5.4,
+      "service_journeys": 63607,
+      "sj_active_now": 50207,
+      "sj_active_horizon": 29707,
+      "sj_expired": 9699,
+      "sj_expired_pct": 15.2,
       "operators_with_lines": 21
     },
     "warnings": [
-      "orari in scadenza: BELLANDO TOURS ha 73 corse attive nei prossimi giorni ma 21 tra 2026-12-20 e 2026-12-26",
-      "orari in scadenza: Gruppo Torinese Trasporti ha 49,730 corse attive nei prossimi giorni ma 23,681 tra 2026-12-20 e 2026-12-26",
-      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-      "contenuto: 29,708 corse attive a 2-3 settimane vs baseline 45,994 (-35%)"
+      "orari in scadenza: BELLANDO T. Srl ha 73 corse attive nei prossimi giorni ma 21 tra 2026-12-21 e 2026-12-27",
+      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-21 e 2026-12-27)",
+      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-21 e 2026-12-27)",
+      "contenuto: 29,707 corse attive a 2-3 settimane vs baseline 45,994 (-35%)"
     ],
-    "warnings_date": "2026-12-06",
+    "warnings_date": "2026-12-07",
     "operator_stats": {
-      "file": "IT-CCISS-NeTEx_L2_ITC1_612060301_2026_12_06_09_01_58.xml.zip",
-      "seconds": 17,
-      "ref_date": "2026-12-06",
+      "file": "IT-CCISS-NeTEx_L2_ITC1_612070300_2026_12_07_09_10_33.xml.zip",
+      "seconds": 19,
+      "ref_date": "2026-12-07",
       "windows": {
         "now": [
-          "2026-12-06",
-          "2026-12-12"
+          "2026-12-07",
+          "2026-12-13"
         ],
         "horizon": [
-          "2026-12-20",
-          "2026-12-26"
+          "2026-12-21",
+          "2026-12-27"
         ]
       },
       "totals": {
         "Line": 610,
         "StopPlace": 19351,
-        "ServiceJourney": 63604,
-        "sj_active_now": 56499,
-        "sj_active_horizon": 29708,
-        "sj_expired": 3404,
+        "ServiceJourney": 63607,
+        "sj_active_now": 50207,
+        "sj_active_horizon": 29707,
+        "sj_expired": 9699,
         "DayType": 4330,
         "unattributed_sj": 0,
-        "sj_expired_pct": 5.4
+        "sj_expired_pct": 15.2
       },
       "operators": {
         "IT:ITC1:Operator:_Business_Owner_at_Location": {
@@ -268,20 +267,6 @@
           "sj_active_horizon": 0,
           "sj_expired": 0,
           "modes": {}
-        },
-        "IT:ITC1:Operator:01537000026:8:op:1": {
-          "name": "A.T.A.P.",
-          "ids": [
-            "IT:ITC1:Operator:01537000026:8:op:1"
-          ],
-          "lines": 68,
-          "service_journeys": 1600,
-          "sj_active_now": 1373,
-          "sj_active_horizon": 1341,
-          "sj_expired": 0,
-          "modes": {
-            "bus": 68
-          }
         },
         "IT:ITC1:Operator::ACI": {
           "name": "Acimmagine Srl",
@@ -334,7 +319,7 @@
           "modes": {}
         },
         "IT:ITC1:Operator::36:op:1": {
-          "name": "Arriva Italia",
+          "name": "Arriva Italia Srl",
           "ids": [
             "IT:ITC1:Operator::36:op:1"
           ],
@@ -359,6 +344,20 @@
           "sj_expired": 0,
           "modes": {
             "bus": 31
+          }
+        },
+        "IT:ITC1:Operator:01537000026:8:op:1": {
+          "name": "ATAP",
+          "ids": [
+            "IT:ITC1:Operator:01537000026:8:op:1"
+          ],
+          "lines": 68,
+          "service_journeys": 1603,
+          "sj_active_now": 1376,
+          "sj_active_horizon": 1344,
+          "sj_expired": 0,
+          "modes": {
+            "bus": 68
           }
         },
         "IT:ITC1:Operator:Atlante": {
@@ -426,7 +425,7 @@
           }
         },
         "IT:ITC1:Operator:04924720156:11:op:1": {
-          "name": "Autostradale S.r.l.",
+          "name": "AUTOSTRADALE",
           "ids": [
             "IT:ITC1:Operator:04924720156:11:op:1"
           ],
@@ -492,7 +491,7 @@
           "modes": {}
         },
         "IT:ITC1:Operator:01803090016:15:op:1": {
-          "name": "BELLANDO TOURS",
+          "name": "BELLANDO T. Srl",
           "ids": [
             "IT:ITC1:Operator:01803090016:15:op:1"
           ],
@@ -732,9 +731,9 @@
           ],
           "lines": 296,
           "service_journeys": 53108,
-          "sj_active_now": 49730,
-          "sj_active_horizon": 23681,
-          "sj_expired": 0,
+          "sj_active_now": 43435,
+          "sj_active_horizon": 23677,
+          "sj_expired": 6295,
           "modes": {
             "bus": 295,
             "metro": 1
@@ -825,7 +824,7 @@
           "modes": {}
         },
         "IT:ITC1:Operator:00890580053:64:op:1": {
-          "name": "MARLETTI AUTOLINEE SRL",
+          "name": "MARLETTI",
           "ids": [
             "IT:ITC1:Operator:00890580053:64:op:1"
           ],
@@ -1128,7 +1127,7 @@
           "modes": {}
         },
         "IT:ITC1:Operator:02080670017:68:op:1": {
-          "name": "VI.MU. - VIAGGI F.LLI MUNARO di MUNARO LORENZO E RICCARDO",
+          "name": "VI-MU",
           "ids": [
             "IT:ITC1:Operator:02080670017:68:op:1"
           ],
@@ -1425,70 +1424,69 @@
     }
   },
   "NUT-ITC1.LVL-1": {
-    "modification_time": "2026-12-06T07:34:14.762+00:00",
-    "file": "IT-CCISS-NeTEx_L1_ITC1_612060301_2026_12_06_08_32_17.xml.zip",
-    "sha256": "a98f9203e690c893c0365cd1cee974c9b21798dc0670fe7de8cc9168d9df7923",
+    "modification_time": "2026-12-07T07:37:48.319+00:00",
+    "file": "IT-CCISS-NeTEx_L1_ITC1_612070300_2026_12_07_08_35_15.xml.zip",
+    "sha256": "6cbbcd42b521a0c436ec8f40b9a16abc10e71ac79e3229b63b8f13b04111d22f",
     "last_status": "feed_warning",
-    "checked_at": "2026-12-06T15:54:31",
+    "checked_at": "2026-12-07T20:13:34",
     "transit_stats": null,
     "feed": {
-      "ref_date": "2026-12-06",
+      "ref_date": "2026-12-07",
       "windows": {
         "now": [
-          "2026-12-06",
-          "2026-12-12"
+          "2026-12-07",
+          "2026-12-13"
         ],
         "horizon": [
-          "2026-12-20",
-          "2026-12-26"
+          "2026-12-21",
+          "2026-12-27"
         ]
       },
       "lines": 1133,
       "stop_places": 29995,
-      "service_journeys": 72510,
-      "sj_active_now": 62857,
-      "sj_active_horizon": 35665,
-      "sj_expired": 5831,
-      "sj_expired_pct": 8.0,
+      "service_journeys": 72513,
+      "sj_active_now": 56565,
+      "sj_active_horizon": 35634,
+      "sj_expired": 12126,
+      "sj_expired_pct": 16.7,
       "operators_with_lines": 57
     },
     "warnings": [
-      "orari in scadenza: BELLANDO TOURS ha 73 corse attive nei prossimi giorni ma 21 tra 2026-12-20 e 2026-12-26",
-      "orari in scadenza: Gruppo Torinese Trasporti ha 49,730 corse attive nei prossimi giorni ma 23,681 tra 2026-12-20 e 2026-12-26",
-      "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-      "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-      "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-      "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-      "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-20 e 2026-12-26)",
-      "contenuto: 35,665 corse attive a 2-3 settimane vs baseline 45,994 (-22%)"
+      "orari in scadenza: BELLANDO T. Srl ha 73 corse attive nei prossimi giorni ma 21 tra 2026-12-21 e 2026-12-27",
+      "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-21 e 2026-12-27)",
+      "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-21 e 2026-12-27)",
+      "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-21 e 2026-12-27)",
+      "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-21 e 2026-12-27)",
+      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-21 e 2026-12-27)",
+      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-21 e 2026-12-27)",
+      "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-21 e 2026-12-27)",
+      "contenuto: 35,634 corse attive a 2-3 settimane vs baseline 45,994 (-22%)"
     ],
-    "warnings_date": "2026-12-06",
+    "warnings_date": "2026-12-07",
     "operator_stats": {
-      "file": "IT-CCISS-NeTEx_L1_ITC1_612060301_2026_12_06_08_32_17.xml.zip",
-      "seconds": 18,
-      "ref_date": "2026-12-06",
+      "file": "IT-CCISS-NeTEx_L1_ITC1_612070300_2026_12_07_08_35_15.xml.zip",
+      "seconds": 20,
+      "ref_date": "2026-12-07",
       "windows": {
         "now": [
-          "2026-12-06",
-          "2026-12-12"
+          "2026-12-07",
+          "2026-12-13"
         ],
         "horizon": [
-          "2026-12-20",
-          "2026-12-26"
+          "2026-12-21",
+          "2026-12-27"
         ]
       },
       "totals": {
         "Line": 1133,
         "StopPlace": 29995,
-        "ServiceJourney": 72510,
-        "sj_active_now": 62857,
-        "sj_active_horizon": 35665,
-        "sj_expired": 5831,
+        "ServiceJourney": 72513,
+        "sj_active_now": 56565,
+        "sj_active_horizon": 35634,
+        "sj_expired": 12126,
         "DayType": 10820,
         "unattributed_sj": 0,
-        "sj_expired_pct": 8.0
+        "sj_expired_pct": 16.7
       },
       "operators": {
         "IT:ITC1:Operator:_Business_Owner_at_Location": {
@@ -1526,20 +1524,6 @@
           "sj_active_horizon": 0,
           "sj_expired": 0,
           "modes": {}
-        },
-        "IT:ITC1:Operator:01537000026:8:op:1": {
-          "name": "A.T.A.P.",
-          "ids": [
-            "IT:ITC1:Operator:01537000026:8:op:1"
-          ],
-          "lines": 68,
-          "service_journeys": 1600,
-          "sj_active_now": 1373,
-          "sj_active_horizon": 1341,
-          "sj_expired": 0,
-          "modes": {
-            "bus": 68
-          }
         },
         "IT:ITC1:Operator:00468420013:301:OP:9": {
           "name": "A.T.A.V. Vigo Spa",
@@ -1661,7 +1645,7 @@
           }
         },
         "IT:ITC1:Operator::36:op:1": {
-          "name": "Arriva Italia",
+          "name": "Arriva Italia Srl",
           "ids": [
             "IT:ITC1:Operator::36:op:1"
           ],
@@ -1686,6 +1670,20 @@
           "sj_expired": 0,
           "modes": {
             "bus": 31
+          }
+        },
+        "IT:ITC1:Operator:01537000026:8:op:1": {
+          "name": "ATAP",
+          "ids": [
+            "IT:ITC1:Operator:01537000026:8:op:1"
+          ],
+          "lines": 68,
+          "service_journeys": 1603,
+          "sj_active_now": 1376,
+          "sj_active_horizon": 1344,
+          "sj_expired": 0,
+          "modes": {
+            "bus": 68
           }
         },
         "IT:ITC1:Operator:Atlante": {
@@ -1835,7 +1833,7 @@
           }
         },
         "IT:ITC1:Operator:04924720156:11:op:1": {
-          "name": "Autostradale S.r.l.",
+          "name": "AUTOSTRADALE",
           "ids": [
             "IT:ITC1:Operator:04924720156:11:op:1"
           ],
@@ -1913,7 +1911,7 @@
           "modes": {}
         },
         "IT:ITC1:Operator:01803090016:15:op:1": {
-          "name": "BELLANDO TOURS",
+          "name": "BELLANDO T. Srl",
           "ids": [
             "IT:ITC1:Operator:01803090016:15:op:1"
           ],
@@ -2064,7 +2062,7 @@
           "lines": 21,
           "service_journeys": 856,
           "sj_active_now": 851,
-          "sj_active_horizon": 806,
+          "sj_active_horizon": 776,
           "sj_expired": 0,
           "modes": {
             "bus": 21
@@ -2299,9 +2297,9 @@
           ],
           "lines": 296,
           "service_journeys": 53108,
-          "sj_active_now": 49730,
-          "sj_active_horizon": 23681,
-          "sj_expired": 0,
+          "sj_active_now": 43435,
+          "sj_active_horizon": 23677,
+          "sj_expired": 6295,
           "modes": {
             "bus": 295,
             "metro": 1
@@ -2488,7 +2486,7 @@
           "modes": {}
         },
         "IT:ITC1:Operator:00890580053:64:op:1": {
-          "name": "MARLETTI AUTOLINEE SRL",
+          "name": "MARLETTI",
           "ids": [
             "IT:ITC1:Operator:00890580053:64:op:1"
           ],
@@ -2953,7 +2951,7 @@
           "modes": {}
         },
         "IT:ITC1:Operator:02080670017:68:op:1": {
-          "name": "VI.MU. - VIAGGI F.LLI MUNARO di MUNARO LORENZO E RICCARDO",
+          "name": "VI-MU",
           "ids": [
             "IT:ITC1:Operator:02080670017:68:op:1"
           ],
@@ -3101,7 +3099,7 @@
         "incoerenza livelli: Autolinee Valle Pesio S.r.l. ha 46 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: BUS COMPANY ha 3,428 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: COAS ha 102 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Consorzio GrandaBus ha 806 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: Consorzio GrandaBus ha 776 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: Giors S.r.l. ha 18 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: GUNETTO Autolinee S.r.l. ha 131 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: Nuova S.A.A.R. S.r.l. ha 73 corse attive in L1 e nessuna in L2",
@@ -3110,7 +3108,7 @@
         "incoerenza livelli: STAC Autoticino ha 222 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: Trotta Bus ha 142 corse attive in L1 e nessuna in L2"
       ],
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     }
   }
 }
