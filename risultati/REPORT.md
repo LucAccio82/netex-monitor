@@ -1,6 +1,6 @@
 # Report monitoraggio NeTEx
 
-Ultimo controllo: **2026-12-08 18:45:49**  ·  generato il 08/12/2026 18:55
+Ultimo controllo: **2026-12-08 22:05:18**  ·  generato il 08/12/2026 22:05
 
 *Corse attive a 2-3 settimane* = corse con almeno un giorno di servizio tra il 14° e il 20° giorno dalla data dell'analisi. La *baseline* è il valore del feed più completo conosciuto per la regione.
 
@@ -10,8 +10,8 @@ Ultimo controllo: **2026-12-08 18:45:49**  ·  generato il 08/12/2026 18:55
 |---|---|---|---|--:|--:|--:|--:|--:|--:|---|
 | Campania | L1 | 05/12/2026 | nessuna novità | 9 | 76.853 | 71.871 | 67.212 | +0% | 1% | 05/12 |
 | Campania | L2 | 30/10/2026 | nessuna novità | 3 | 13.885 | 3.024 | 3.024 | -96% | 78% | 17/11 |
-| Piemonte | L1 | 08/12/2026 | ⚠️ avvisi | 57 | 72.513 | 45.508 | 34.934 | -24% | 31% | 08/12 |
-| Piemonte | L2 | 08/12/2026 | ⚠️ avvisi | 21 | 63.607 | 39.495 | 29.084 | -37% | 32% | 08/12 |
+| Piemonte | L1 | 08/12/2026 | nessuna novità | 57 | 72.513 | 45.508 | 34.934 | -24% | 31% | 08/12 |
+| Piemonte | L2 | 08/12/2026 | nessuna novità | 21 | 63.607 | 39.495 | 29.084 | -37% | 32% | 08/12 |
 
 Baseline: Campania **67.212** (L1, 05/12/2026), Piemonte **45.994** (L1, 17/11/2026)
 
