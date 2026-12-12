@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T23:43:34",
+  "run_at": "2026-12-12T03:44:59",
   "dry_run": false,
   "regions": [
     {
@@ -122,31 +122,15 @@
         }
       },
       "notes": [],
-      "consistency_warnings": [
-        "incoerenza livelli: Arenaways ha 28 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Acquesi ha 14 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Giachino S.r.l. ha 255 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Nuova Benese S.r.l. ha 137 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Val Borbera ha 45 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Autolinee Valle Pesio S.r.l. ha 34 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: BUS COMPANY ha 2,243 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: COAS ha 26 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Consorzio GrandaBus ha 643 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Giors S.r.l. ha 8 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: GUNETTO Autolinee S.r.l. ha 79 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Nuova S.A.A.R. S.r.l. ha 31 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: S.A.C. S.r.l. ha 175 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: SAV Autolinee S.r.l. ha 54 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: STAC Autoticino ha 114 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: Trotta Bus ha 117 corse attive in L1 e nessuna in L2"
-      ],
+      "consistency_warnings": [],
       "levels": [
         {
           "level": 1,
           "snapshot_id": "NUT-ITC1.LVL-1",
-          "status": "feed_warning",
+          "status": "no_update",
           "remote_modification_time": "2026-12-11T07:53:02.272+00:00",
           "remote_file": "IT-CCISS-NeTEx_L1_ITC1_612110300_2026_12_11_08_49_48.xml.zip",
+          "current_file": "IT-CCISS-NeTEx_L1_ITC1_612110300_2026_12_11_08_49_48.xml.zip",
           "feed": {
             "ref_date": "2026-12-11",
             "windows": {
@@ -168,44 +152,15 @@
             "sj_expired_pct": 31.3,
             "operators_with_lines": 57
           },
-          "operators_attention": {
-            "CHIESA": {
-              "lines_prev": 1,
-              "lines_cur": 1,
-              "sj_prev": 4,
-              "sj_cur": 0,
-              "sj_change_pct": -100.0,
-              "stato": "CALO CORSE"
-            }
-          },
-          "baseline_delta": {
-            "baseline": 45994,
-            "current": 31107,
-            "change_pct": -32.4
-          },
-          "warnings": [
-            "operatore CHIESA: corse attive 4 -> 0 (-100.0%), linee 1 -> 1",
-            "orari scaduti: 22,694 corse su 72,513 (31%) non hanno piu' giorni di servizio",
-            "orari in scadenza: AMAG ha 518 corse attive nei prossimi giorni ma 0 tra 2026-12-25 e 2026-12-31",
-            "orari in scadenza: BELLANDO T. Srl ha 72 corse attive nei prossimi giorni ma 21 tra 2026-12-25 e 2026-12-31",
-            "orari in scadenza: COAS ha 110 corse attive nei prossimi giorni ma 26 tra 2026-12-25 e 2026-12-31",
-            "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-25 e 2026-12-31)",
-            "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-25 e 2026-12-31)",
-            "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-25 e 2026-12-31)",
-            "orari in scadenza: Nuova S.A.A.R. S.r.l. ha 71 corse attive nei prossimi giorni ma 31 tra 2026-12-25 e 2026-12-31",
-            "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-25 e 2026-12-31)",
-            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-25 e 2026-12-31)",
-            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-25 e 2026-12-31)",
-            "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-25 e 2026-12-31)",
-            "contenuto: 31,107 corse attive a 2-3 settimane vs baseline 45,994 (-32%)"
-          ]
+          "transit_stats": null
         },
         {
           "level": 2,
           "snapshot_id": "NUT-ITC1.LVL-2",
-          "status": "feed_warning",
+          "status": "no_update",
           "remote_modification_time": "2026-12-11T08:46:48.212+00:00",
           "remote_file": "IT-CCISS-NeTEx_L2_ITC1_612110300_2026_12_11_09_44_18.xml.zip",
+          "current_file": "IT-CCISS-NeTEx_L2_ITC1_612110300_2026_12_11_09_44_18.xml.zip",
           "feed": {
             "ref_date": "2026-12-11",
             "windows": {
@@ -227,30 +182,17 @@
             "sj_expired_pct": 31.9,
             "operators_with_lines": 21
           },
-          "operators_attention": {
-            "CHIESA": {
-              "lines_prev": 1,
-              "lines_cur": 1,
-              "sj_prev": 4,
-              "sj_cur": 0,
-              "sj_change_pct": -100.0,
-              "stato": "CALO CORSE"
-            }
-          },
-          "baseline_delta": {
-            "baseline": 45994,
-            "current": 27104,
-            "change_pct": -41.1
-          },
-          "warnings": [
-            "operatore CHIESA: corse attive 4 -> 0 (-100.0%), linee 1 -> 1",
-            "orari scaduti: 20,260 corse su 63,607 (32%) non hanno piu' giorni di servizio",
-            "orari in scadenza: AMAG ha 518 corse attive nei prossimi giorni ma 0 tra 2026-12-25 e 2026-12-31",
-            "orari in scadenza: BELLANDO T. Srl ha 72 corse attive nei prossimi giorni ma 21 tra 2026-12-25 e 2026-12-31",
-            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-25 e 2026-12-31)",
-            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-25 e 2026-12-31)",
-            "contenuto: 27,104 corse attive a 2-3 settimane vs baseline 45,994 (-41%)"
-          ]
+          "transit_stats": {
+            "stops": 19378,
+            "patterns": 4763,
+            "constrained_transfers": 0,
+            "vertices": 2838011,
+            "edges": 7316650,
+            "patterns_removed": 873,
+            "patterns_total_in_feed": 5636,
+            "isolated_stops": 126,
+            "transfers": 332947
+          }
         }
       ]
     }
