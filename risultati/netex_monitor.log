@@ -2561,3 +2561,33 @@ RuntimeError: download fallito dopo 3 tentativi: OSError: download incompleto: r
 2026-12-15 02:12:57,460 WARNING [NUT-ITC1] incoerenza livelli: STAC Autoticino ha 106 corse attive in L1 e nessuna in L2
 2026-12-15 02:12:57,460 WARNING [NUT-ITC1] incoerenza livelli: Trotta Bus ha 117 corse attive in L1 e nessuna in L2
 2026-12-15 02:12:57,466 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:feed_warning,L2:feed_warning ===
+2026-12-15 07:58:33,383 INFO === avvio controllo (dry_run=False, force=False) ===
+2026-12-15 07:58:35,226 INFO API ok: 52 snapshot
+2026-12-15 07:58:35,227 INFO [NUT-ITF3.LVL-1] remoto: 2026-12-13T07:20:29.722+00:00 (IT-CCISS-NeTEx_L1_ITF3_612130300_2026_12_13_08_19_28.xml.zip) | noto: 2026-12-13T07:20:29.722+00:00
+2026-12-15 07:58:35,227 INFO [NUT-ITF3.LVL-2] remoto: 2026-12-13T07:55:18.028+00:00 (IT-CCISS-NeTEx_L2_ITF3_612130300_2026_12_13_08_55_17.xml.zip) | noto: 2026-12-13T07:55:18.028+00:00
+2026-12-15 07:58:35,227 INFO [NUT-ITC1.LVL-1] remoto: 2026-12-15T07:35:13.655+00:00 (IT-CCISS-NeTEx_L1_ITC1_612150300_2026_12_15_08_33_28.xml.zip) | noto: 2026-12-14T07:23:51.067+00:00
+2026-12-15 07:58:35,227 INFO [NUT-ITC1.LVL-1] download https://www.cciss.it/nap/public/api/export/612150300/IT-CCISS-NeTEx_L1_ITC1_612150300_2026_12_15_08_33_28.xml.zip -> /home/runner/work/netex-monitor/netex-monitor/work/PIEMONTE/IT-CCISS-NeTEx_L1_ITC1_612150300_2026_12_15_08_33_28.xml.zip
+2026-12-15 07:58:35,227 INFO [NUT-ITC1.LVL-1] tentativo di download 1/3 (stallo max 90 s, durata max 3600 s)
+2026-12-15 07:58:35,227 INFO [NUT-ITC1.LVL-1] connessione in corso...
+2026-12-15 07:58:38,010 INFO [NUT-ITC1.LVL-1] risposta HTTP 200 dopo 2.8 s | Content-Length=47.7 MB | Content-Type=application/zip
+2026-12-15 08:01:09,294 WARNING [NUT-ITC1.LVL-1] tentativo 1 fallito dopo 2.2 MB: OSError: download incompleto: ricevuti 2211833 byte su 47713449
+2026-12-15 08:01:09,294 INFO [NUT-ITC1.LVL-1] nuovo tentativo tra 30 s
+2026-12-15 08:01:39,295 INFO [NUT-ITC1.LVL-1] tentativo di download 2/3 (stallo max 90 s, durata max 3600 s)
+2026-12-15 08:01:39,295 INFO [NUT-ITC1.LVL-1] connessione in corso...
+2026-12-15 08:01:41,706 INFO [NUT-ITC1.LVL-1] risposta HTTP 200 dopo 2.4 s | Content-Length=47.7 MB | Content-Type=application/zip
+2026-12-15 08:08:24,051 WARNING [NUT-ITC1.LVL-1] tentativo 2 fallito dopo 4.8 MB: OSError: download incompleto: ricevuti 4806558 byte su 47713449
+2026-12-15 08:08:24,053 INFO [NUT-ITC1.LVL-1] nuovo tentativo tra 60 s
+2026-12-15 08:09:24,053 INFO [NUT-ITC1.LVL-1] tentativo di download 3/3 (stallo max 90 s, durata max 3600 s)
+2026-12-15 08:09:24,053 INFO [NUT-ITC1.LVL-1] connessione in corso...
+2026-12-15 08:09:25,612 INFO [NUT-ITC1.LVL-1] risposta HTTP 200 dopo 1.6 s | Content-Length=47.7 MB | Content-Type=application/zip
+2026-12-15 08:16:44,934 INFO [NUT-ITC1.LVL-1] scaricati 5.0 / 47.7 MB in 441 s (0.01 MB/s)
+2026-12-15 08:18:59,049 WARNING [NUT-ITC1.LVL-1] tentativo 3 fallito dopo 5.6 MB: TimeoutError: The read operation timed out
+2026-12-15 08:18:59,051 ERROR [NUT-ITC1.LVL-1] download fallito: download fallito dopo 3 tentativi: TimeoutError: The read operation timed out
+Traceback (most recent call last):
+  File "/home/runner/work/netex-monitor/netex-monitor/script/check_netex.py", line 480, in process_region
+    download(link, dest, sha, cfg, sid)
+  File "/home/runner/work/netex-monitor/netex-monitor/script/check_netex.py", line 158, in download
+    raise RuntimeError(f"download fallito dopo {retries} tentativi: {type(last_err).__name__}: {last_err}")
+RuntimeError: download fallito dopo 3 tentativi: TimeoutError: The read operation timed out
+2026-12-15 08:18:59,053 INFO [NUT-ITC1.LVL-2] remoto: 2026-12-14T07:53:38.219+00:00 (IT-CCISS-NeTEx_L2_ITC1_612140300_2026_12_14_08_51_49.xml.zip) | noto: 2026-12-14T07:53:38.219+00:00
+2026-12-15 08:18:59,056 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:error,L2:no_update ===
