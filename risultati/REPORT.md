@@ -1,6 +1,6 @@
 # Report monitoraggio NeTEx
 
-Ultimo controllo: **2026-12-15 07:58:33**  ·  generato il 15/12/2026 08:19
+Ultimo controllo: **2026-12-16 02:27:59**  ·  generato il 16/12/2026 02:32
 
 *Corse attive a 2-3 settimane* = corse con almeno un giorno di servizio tra il 14° e il 20° giorno dalla data dell'analisi. La *baseline* è il valore del feed più completo conosciuto per la regione.
 
@@ -10,8 +10,8 @@ Ultimo controllo: **2026-12-15 07:58:33**  ·  generato il 15/12/2026 08:19
 |---|---|---|---|--:|--:|--:|--:|--:|--:|---|
 | Campania | L1 | 13/12/2026 | nessuna novità | 9 | 74.523 | 58.940 | 51.877 | -23% | 1% | 13/12 |
 | Campania | L2 | 13/12/2026 | nessuna novità | 1 | 2.276 | 1.639 | 1.635 | -98% | 0% | 13/12 |
-| Piemonte | L1 | 15/12/2026 | ❌ errore | 57 | 56.063 | 46.143 | 40.928 | -11% | 10% | 15/12 |
-| Piemonte | L2 | 14/12/2026 | nessuna novità | 21 | 47.202 | 40.145 | 37.234 | -19% | 7% | 15/12 |
+| Piemonte | L1 | 15/12/2026 | ⚠️ avvisi | 57 | 56.064 | 46.144 | 40.880 | -11% | 10% | 16/12 |
+| Piemonte | L2 | 15/12/2026 | ⚠️ avvisi | 21 | 47.203 | 40.146 | 37.214 | -19% | 7% | 16/12 |
 
 Baseline: Campania **67.212** (L1, 05/12/2026), Piemonte **45.994** (L1, 17/11/2026)
 
@@ -41,47 +41,47 @@ Ultimi avvisi noti per ciascun livello (si aggiornano quando esce una nuova vers
 
 ### Piemonte
 
-**Livello 1** (versione del 14/12/2026, analisi del 2026-12-15):
-- orari in scadenza: AMAG ha 518 corse attive nei prossimi giorni ma 0 tra 2026-12-29 e 2027-01-04
-- orari in scadenza: BELLANDO T. Srl ha 73 corse attive nei prossimi giorni ma 16 tra 2026-12-29 e 2027-01-04
-- orari in scadenza: COAS ha 110 corse attive nei prossimi giorni ma 26 tra 2026-12-29 e 2027-01-04
-- operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-29 e 2027-01-04)
-- operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-29 e 2027-01-04)
-- operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-29 e 2027-01-04)
-- orari in scadenza: Nuova S.A.A.R. S.r.l. ha 71 corse attive nei prossimi giorni ma 31 tra 2026-12-29 e 2027-01-04
-- operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-29 e 2027-01-04)
-- operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-29 e 2027-01-04)
-- orari in scadenza: SAV Autolinee S.r.l. ha 94 corse attive nei prossimi giorni ma 44 tra 2026-12-29 e 2027-01-04
-- orari in scadenza: STAC Autoticino ha 227 corse attive nei prossimi giorni ma 106 tra 2026-12-29 e 2027-01-04
-- operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-29 e 2027-01-04)
-- orari in scadenza: VI-MU ha 84 corse attive nei prossimi giorni ma 41 tra 2026-12-29 e 2027-01-04
-- operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-29 e 2027-01-04)
+**Livello 1** (versione del 15/12/2026, analisi del 2026-12-16):
+- orari in scadenza: AMAG ha 518 corse attive nei prossimi giorni ma 0 tra 2026-12-30 e 2027-01-05
+- orari in scadenza: BELLANDO T. Srl ha 73 corse attive nei prossimi giorni ma 16 tra 2026-12-30 e 2027-01-05
+- orari in scadenza: COAS ha 110 corse attive nei prossimi giorni ma 26 tra 2026-12-30 e 2027-01-05
+- operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
+- operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
+- operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
+- orari in scadenza: Nuova S.A.A.R. S.r.l. ha 71 corse attive nei prossimi giorni ma 31 tra 2026-12-30 e 2027-01-05
+- operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
+- operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
+- orari in scadenza: SAV Autolinee S.r.l. ha 94 corse attive nei prossimi giorni ma 44 tra 2026-12-30 e 2027-01-05
+- orari in scadenza: STAC Autoticino ha 227 corse attive nei prossimi giorni ma 102 tra 2026-12-30 e 2027-01-05
+- operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
+- orari in scadenza: VI-MU ha 84 corse attive nei prossimi giorni ma 41 tra 2026-12-30 e 2027-01-05
+- operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
 
-**Livello 2** (versione del 14/12/2026, analisi del 2026-12-15):
-- orari in scadenza: AMAG ha 518 corse attive nei prossimi giorni ma 0 tra 2026-12-29 e 2027-01-04
-- orari in scadenza: BELLANDO T. Srl ha 73 corse attive nei prossimi giorni ma 16 tra 2026-12-29 e 2027-01-04
-- operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-29 e 2027-01-04)
-- operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-29 e 2027-01-04)
-- orari in scadenza: VI-MU ha 84 corse attive nei prossimi giorni ma 41 tra 2026-12-29 e 2027-01-04
-- contenuto: 37,234 corse attive a 2-3 settimane vs baseline 45,994 (-19%)
+**Livello 2** (versione del 15/12/2026, analisi del 2026-12-16):
+- orari in scadenza: AMAG ha 518 corse attive nei prossimi giorni ma 0 tra 2026-12-30 e 2027-01-05
+- orari in scadenza: BELLANDO T. Srl ha 73 corse attive nei prossimi giorni ma 16 tra 2026-12-30 e 2027-01-05
+- operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
+- operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
+- orari in scadenza: VI-MU ha 84 corse attive nei prossimi giorni ma 41 tra 2026-12-30 e 2027-01-05
+- contenuto: 37,214 corse attive a 2-3 settimane vs baseline 45,994 (-19%)
 
-**Coerenza L1 ⊆ L2** (verifica del 2026-12-15):
+**Coerenza L1 ⊆ L2** (verifica del 2026-12-16):
 - incoerenza livelli: Arenaways ha 24 corse attive in L1 e nessuna in L2
-- incoerenza livelli: Autolinee Acquesi ha 14 corse attive in L1 e nessuna in L2
-- incoerenza livelli: Autolinee Giachino S.r.l. ha 245 corse attive in L1 e nessuna in L2
+- incoerenza livelli: Autolinee Acquesi ha 10 corse attive in L1 e nessuna in L2
+- incoerenza livelli: Autolinee Giachino S.r.l. ha 243 corse attive in L1 e nessuna in L2
 - incoerenza livelli: Autolinee Nuova Benese S.r.l. ha 123 corse attive in L1 e nessuna in L2
 - incoerenza livelli: Autolinee Val Borbera ha 41 corse attive in L1 e nessuna in L2
 - incoerenza livelli: Autolinee Valle Pesio S.r.l. ha 28 corse attive in L1 e nessuna in L2
-- incoerenza livelli: BUS COMPANY ha 2,096 corse attive in L1 e nessuna in L2
+- incoerenza livelli: BUS COMPANY ha 2,086 corse attive in L1 e nessuna in L2
 - incoerenza livelli: COAS ha 26 corse attive in L1 e nessuna in L2
-- incoerenza livelli: Consorzio GrandaBus ha 557 corse attive in L1 e nessuna in L2
+- incoerenza livelli: Consorzio GrandaBus ha 553 corse attive in L1 e nessuna in L2
 - incoerenza livelli: Giors S.r.l. ha 8 corse attive in L1 e nessuna in L2
 - incoerenza livelli: GUNETTO Autolinee S.r.l. ha 79 corse attive in L1 e nessuna in L2
 - incoerenza livelli: Nuova S.A.A.R. S.r.l. ha 31 corse attive in L1 e nessuna in L2
 - incoerenza livelli: S.A.C. S.r.l. ha 155 corse attive in L1 e nessuna in L2
 - incoerenza livelli: SAV Autolinee S.r.l. ha 44 corse attive in L1 e nessuna in L2
-- incoerenza livelli: STAC Autoticino ha 106 corse attive in L1 e nessuna in L2
-- incoerenza livelli: Trotta Bus ha 117 corse attive in L1 e nessuna in L2
+- incoerenza livelli: STAC Autoticino ha 102 corse attive in L1 e nessuna in L2
+- incoerenza livelli: Trotta Bus ha 113 corse attive in L1 e nessuna in L2
 
 ## Andamento
 
