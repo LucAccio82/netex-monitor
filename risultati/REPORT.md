@@ -1,6 +1,6 @@
 # Report monitoraggio NeTEx
 
-Ultimo controllo: **2026-12-16 04:52:16**  ·  generato il 16/12/2026 04:52
+Ultimo controllo: **2026-12-16 17:24:31**  ·  generato il 16/12/2026 17:30
 
 *Corse attive a 2-3 settimane* = corse con almeno un giorno di servizio tra il 14° e il 20° giorno dalla data dell'analisi. La *baseline* è il valore del feed più completo conosciuto per la regione.
 
@@ -10,8 +10,8 @@ Ultimo controllo: **2026-12-16 04:52:16**  ·  generato il 16/12/2026 04:52
 |---|---|---|---|--:|--:|--:|--:|--:|--:|---|
 | Campania | L1 | 13/12/2026 | nessuna novità | 9 | 74.523 | 58.940 | 51.877 | -23% | 1% | 13/12 |
 | Campania | L2 | 13/12/2026 | nessuna novità | 1 | 2.276 | 1.639 | 1.635 | -98% | 0% | 13/12 |
-| Piemonte | L1 | 15/12/2026 | nessuna novità | 57 | 56.064 | 46.144 | 40.880 | -11% | 10% | 16/12 |
-| Piemonte | L2 | 15/12/2026 | nessuna novità | 21 | 47.203 | 40.146 | 37.214 | -19% | 7% | 16/12 |
+| Piemonte | L1 | 16/12/2026 | ⚠️ avvisi | 57 | 56.087 | 46.167 | 40.882 | -11% | 10% | 16/12 |
+| Piemonte | L2 | 16/12/2026 | ⚠️ avvisi | 21 | 47.226 | 40.169 | 37.216 | -19% | 7% | 16/12 |
 
 Baseline: Campania **67.212** (L1, 05/12/2026), Piemonte **45.994** (L1, 17/11/2026)
 
@@ -41,7 +41,7 @@ Ultimi avvisi noti per ciascun livello (si aggiornano quando esce una nuova vers
 
 ### Piemonte
 
-**Livello 1** (versione del 15/12/2026, analisi del 2026-12-16):
+**Livello 1** (versione del 16/12/2026, analisi del 2026-12-16):
 - orari in scadenza: AMAG ha 518 corse attive nei prossimi giorni ma 0 tra 2026-12-30 e 2027-01-05
 - orari in scadenza: BELLANDO T. Srl ha 73 corse attive nei prossimi giorni ma 16 tra 2026-12-30 e 2027-01-05
 - orari in scadenza: COAS ha 110 corse attive nei prossimi giorni ma 26 tra 2026-12-30 e 2027-01-05
@@ -57,13 +57,13 @@ Ultimi avvisi noti per ciascun livello (si aggiornano quando esce una nuova vers
 - orari in scadenza: VI-MU ha 84 corse attive nei prossimi giorni ma 41 tra 2026-12-30 e 2027-01-05
 - operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
 
-**Livello 2** (versione del 15/12/2026, analisi del 2026-12-16):
+**Livello 2** (versione del 16/12/2026, analisi del 2026-12-16):
 - orari in scadenza: AMAG ha 518 corse attive nei prossimi giorni ma 0 tra 2026-12-30 e 2027-01-05
 - orari in scadenza: BELLANDO T. Srl ha 73 corse attive nei prossimi giorni ma 16 tra 2026-12-30 e 2027-01-05
 - operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
 - operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-30 e 2027-01-05)
 - orari in scadenza: VI-MU ha 84 corse attive nei prossimi giorni ma 41 tra 2026-12-30 e 2027-01-05
-- contenuto: 37,214 corse attive a 2-3 settimane vs baseline 45,994 (-19%)
+- contenuto: 37,216 corse attive a 2-3 settimane vs baseline 45,994 (-19%)
 
 **Coerenza L1 ⊆ L2** (verifica del 2026-12-16):
 - incoerenza livelli: Arenaways ha 24 corse attive in L1 e nessuna in L2
