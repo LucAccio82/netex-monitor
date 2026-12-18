@@ -2952,3 +2952,10 @@ RuntimeError: download fallito dopo 3 tentativi: TimeoutError: The read operatio
 2026-12-18 13:42:07,054 WARNING [NUT-ITC1.LVL-1] contenuto: 35,857 corse attive a 2-3 settimane vs baseline 45,994 (-22%)
 2026-12-18 13:42:07,054 WARNING [NUT-ITC1.LVL-2] contenuto: 35,857 corse attive a 2-3 settimane vs baseline 45,994 (-22%)
 2026-12-18 13:42:07,064 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:feed_warning,L2:feed_warning ===
+2026-12-18 16:29:49,029 INFO === avvio controllo (dry_run=False, force=False) ===
+2026-12-18 16:29:50,987 INFO API ok: 52 snapshot
+2026-12-18 16:29:50,987 INFO [NUT-ITF3.LVL-1] remoto: 2026-12-13T07:20:29.722+00:00 (IT-CCISS-NeTEx_L1_ITF3_612130300_2026_12_13_08_19_28.xml.zip) | noto: 2026-12-13T07:20:29.722+00:00
+2026-12-18 16:29:50,987 INFO [NUT-ITF3.LVL-2] remoto: 2026-12-13T07:55:18.028+00:00 (IT-CCISS-NeTEx_L2_ITF3_612130300_2026_12_13_08_55_17.xml.zip) | noto: 2026-12-13T07:55:18.028+00:00
+2026-12-18 16:29:50,988 INFO [NUT-ITC1.LVL-1] remoto: 2026-12-18T07:27:07.626+00:00 (IT-CCISS-NeTEx_L1_ITC1_612180300_2026_12_18_08_25_40.xml.zip) | noto: 2026-12-18T07:27:07.626+00:00
+2026-12-18 16:29:50,988 INFO [NUT-ITC1.LVL-2] remoto: 2026-12-18T08:15:56.355+00:00 (IT-CCISS-NeTEx_L2_ITC1_612180300_2026_12_18_09_14_28.xml.zip) | noto: 2026-12-18T08:15:56.355+00:00
+2026-12-18 16:29:50,991 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:no_update,L2:no_update ===
