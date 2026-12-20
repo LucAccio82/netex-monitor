@@ -1,79 +1,3 @@
-2026-11-17 16:15:34,027 WARNING [NUT-ITC1] incoerenza livelli: COAS ha 98 corse attive in L1 e nessuna in L2
-2026-11-17 16:15:34,027 WARNING [NUT-ITC1] incoerenza livelli: Consorzio GrandaBus ha 858 corse attive in L1 e nessuna in L2
-2026-11-17 16:15:34,027 WARNING [NUT-ITC1] incoerenza livelli: Giors S.r.l. ha 18 corse attive in L1 e nessuna in L2
-2026-11-17 16:15:34,027 WARNING [NUT-ITC1] incoerenza livelli: GUNETTO Autolinee S.r.l. ha 150 corse attive in L1 e nessuna in L2
-2026-11-17 16:15:34,028 WARNING [NUT-ITC1] incoerenza livelli: Nuova S.A.A.R. S.r.l. ha 76 corse attive in L1 e nessuna in L2
-2026-11-17 16:15:34,028 WARNING [NUT-ITC1] incoerenza livelli: S.A.C. S.r.l. ha 213 corse attive in L1 e nessuna in L2
-2026-11-17 16:15:34,028 WARNING [NUT-ITC1] incoerenza livelli: SAV Autolinee S.r.l. ha 106 corse attive in L1 e nessuna in L2
-2026-11-17 16:15:34,028 WARNING [NUT-ITC1] incoerenza livelli: STAC Autoticino ha 228 corse attive in L1 e nessuna in L2
-2026-11-17 16:15:34,028 WARNING [NUT-ITC1] incoerenza livelli: Trotta Bus ha 158 corse attive in L1 e nessuna in L2
-2026-11-17 16:15:34,034 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:feed_warning,L2:no_update ===
-2026-11-17 16:34:24,778 INFO === avvio controllo (dry_run=False, force=True) ===
-2026-11-17 16:34:26,859 INFO API ok: 52 snapshot
-2026-11-17 16:34:26,859 INFO [NUT-ITF3.LVL-1] remoto: 2026-11-01T06:46:52.934+00:00 (IT-CCISS-NeTEx_L1_ITF3_611010300_2026_11_01_07_46_19.xml.zip) | noto: 2026-11-01T06:46:52.934+00:00
-2026-11-17 16:34:26,859 INFO [NUT-ITF3.LVL-1] download https://www.cciss.it/nap/public/api/export/611010300/IT-CCISS-NeTEx_L1_ITF3_611010300_2026_11_01_07_46_19.xml.zip -> /home/runner/work/netex-monitor/netex-monitor/work/CAMPANIA/IT-CCISS-NeTEx_L1_ITF3_611010300_2026_11_01_07_46_19.xml.zip
-2026-11-17 16:34:26,859 INFO [NUT-ITF3.LVL-1] tentativo di download 1/3 (stallo max 90 s, durata max 3600 s)
-2026-11-17 16:34:26,859 INFO [NUT-ITF3.LVL-1] connessione in corso...
-2026-11-17 16:34:33,871 INFO [NUT-ITF3.LVL-1] risposta HTTP 200 dopo 7.0 s | Content-Length=39.3 MB | Content-Type=application/zip
-2026-11-17 16:34:44,851 INFO [NUT-ITF3.LVL-1] scaricati 5.0 / 39.3 MB in 18 s (0.28 MB/s)
-2026-11-17 16:34:55,339 INFO [NUT-ITF3.LVL-1] scaricati 10.0 / 39.3 MB in 28 s (0.35 MB/s)
-2026-11-17 16:35:05,882 INFO [NUT-ITF3.LVL-1] scaricati 15.0 / 39.3 MB in 39 s (0.38 MB/s)
-2026-11-17 16:35:16,380 INFO [NUT-ITF3.LVL-1] scaricati 20.0 / 39.3 MB in 50 s (0.40 MB/s)
-2026-11-17 16:35:36,337 INFO [NUT-ITF3.LVL-1] scaricati 25.0 / 39.3 MB in 69 s (0.36 MB/s)
-2026-11-17 16:35:58,153 INFO [NUT-ITF3.LVL-1] scaricati 30.0 / 39.3 MB in 91 s (0.33 MB/s)
-2026-11-17 16:36:19,967 INFO [NUT-ITF3.LVL-1] scaricati 35.0 / 39.3 MB in 113 s (0.31 MB/s)
-2026-11-17 16:36:38,824 INFO [NUT-ITF3.LVL-1] trasferimento chiuso: 39.3 MB in 132 s
-2026-11-17 16:36:38,824 INFO [NUT-ITF3.LVL-1] download completato (39.3 MB), hash verificato
-2026-11-17 16:36:52,706 INFO [NUT-ITF3.LVL-1] analisi feed: 9 operatori con linee, 845 linee, 74,828 corse (60,854 attive 7gg, 55,139 attive 2026-12-01..2026-12-07, 15.4% scadute) in 14 s
-2026-11-17 16:36:52,706 WARNING [NUT-ITF3.LVL-1] orari in scadenza: BA0007 ha 2,075 corse attive nei prossimi giorni ma 0 tra 2026-12-01 e 2026-12-07
-2026-11-17 16:36:52,706 WARNING [NUT-ITF3.LVL-1] orari in scadenza: BUSITALIA CAMPANIA ha 3,710 corse attive nei prossimi giorni ma 0 tra 2026-12-01 e 2026-12-07
-2026-11-17 16:36:52,706 INFO [NUT-ITF3.LVL-2] remoto: 2026-10-30T07:21:18.147+00:00 (IT-CCISS-NeTEx_L2_ITF3_610300300_2026_10_30_08_21_04.xml.zip) | noto: 2026-10-30T07:21:18.147+00:00
-2026-11-17 16:36:52,707 INFO [NUT-ITF3.LVL-2] download https://www.cciss.it/nap/public/api/export/610300300/IT-CCISS-NeTEx_L2_ITF3_610300300_2026_10_30_08_21_04.xml.zip -> /home/runner/work/netex-monitor/netex-monitor/work/CAMPANIA/IT-CCISS-NeTEx_L2_ITF3_610300300_2026_10_30_08_21_04.xml.zip
-2026-11-17 16:36:52,707 INFO [NUT-ITF3.LVL-2] tentativo di download 1/3 (stallo max 90 s, durata max 3600 s)
-2026-11-17 16:36:52,707 INFO [NUT-ITF3.LVL-2] connessione in corso...
-2026-11-17 16:36:54,735 INFO [NUT-ITF3.LVL-2] risposta HTTP 200 dopo 2.0 s | Content-Length=10.3 MB | Content-Type=application/zip
-2026-11-17 16:37:05,694 INFO [NUT-ITF3.LVL-2] scaricati 5.0 / 10.3 MB in 13 s (0.39 MB/s)
-2026-11-17 16:37:16,644 INFO [NUT-ITF3.LVL-2] scaricati 10.0 / 10.3 MB in 24 s (0.42 MB/s)
-2026-11-17 16:37:17,333 INFO [NUT-ITF3.LVL-2] trasferimento chiuso: 10.3 MB in 25 s
-2026-11-17 16:37:17,333 INFO [NUT-ITF3.LVL-2] download completato (10.3 MB), hash verificato
-2026-11-17 16:37:20,834 INFO [NUT-ITF3.LVL-2] analisi feed: 3 operatori con linee, 150 linee, 13,885 corse (3,024 attive 7gg, 3,024 attive 2026-12-01..2026-12-07, 78.2% scadute) in 3 s
-2026-11-17 16:37:20,834 WARNING [NUT-ITF3.LVL-2] orari scaduti: 10,856 corse su 13,885 (78%) non hanno piu' giorni di servizio
-2026-11-17 16:37:20,834 WARNING [NUT-ITF3.LVL-2] operatore senza servizio attivo: BA0007 (28 linee, 2,197 corse, 2,197 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-01 e 2026-12-07)
-2026-11-17 16:37:20,835 WARNING [NUT-ITF3.LVL-2] contenuto: 3,024 corse attive a 2-3 settimane vs baseline 55,139 (-94%)
-2026-11-17 16:37:20,839 WARNING [NUT-ITF3] incoerenza livelli: A.T.C. AZIENDA TRASPORTI CAMPANI S.R.L. ha 117 corse attive in L1 e nessuna in L2
-2026-11-17 16:37:20,839 WARNING [NUT-ITF3] incoerenza livelli: AIR CAMPANIA ha 4,977 corse attive in L1 e nessuna in L2
-2026-11-17 16:37:20,839 WARNING [NUT-ITF3] incoerenza livelli: ALILAURO ha 13,898 corse attive in L1 e nessuna in L2
-2026-11-17 16:37:20,839 WARNING [NUT-ITF3] incoerenza livelli: AZIENDA NAPOLETANA MOBILITÀ ha 24,355 corse attive in L1 e nessuna in L2
-2026-11-17 16:37:20,839 WARNING [NUT-ITF3] incoerenza livelli: CO.SA.T. SOCIETÀ CONSORTILE A R. L. ha 1,051 corse attive in L1 e nessuna in L2
-2026-11-17 16:37:20,839 WARNING [NUT-ITF3] incoerenza livelli: ENTE  AUTONOMO VOLTURNO ha 8,430 corse attive in L1 e solo 713 in L2 (-92%)
-2026-11-17 16:37:20,840 INFO [NUT-ITC1.LVL-1] remoto: 2026-11-17T07:31:59.746+00:00 (IT-CCISS-NeTEx_L1_ITC1_611170300_2026_11_17_08_29_23.xml.zip) | noto: 2026-11-17T07:31:59.746+00:00
-2026-11-17 16:37:20,840 INFO [NUT-ITC1.LVL-1] download https://www.cciss.it/nap/public/api/export/611170300/IT-CCISS-NeTEx_L1_ITC1_611170300_2026_11_17_08_29_23.xml.zip -> /home/runner/work/netex-monitor/netex-monitor/work/PIEMONTE/IT-CCISS-NeTEx_L1_ITC1_611170300_2026_11_17_08_29_23.xml.zip
-2026-11-17 16:37:20,840 INFO [NUT-ITC1.LVL-1] tentativo di download 1/3 (stallo max 90 s, durata max 3600 s)
-2026-11-17 16:37:20,840 INFO [NUT-ITC1.LVL-1] connessione in corso...
-2026-11-17 16:37:21,934 INFO [NUT-ITC1.LVL-1] risposta HTTP 200 dopo 1.1 s | Content-Length=60.2 MB | Content-Type=application/zip
-2026-11-17 16:37:32,591 INFO [NUT-ITC1.LVL-1] scaricati 5.0 / 60.2 MB in 12 s (0.43 MB/s)
-2026-11-17 16:37:43,245 INFO [NUT-ITC1.LVL-1] scaricati 10.0 / 60.2 MB in 22 s (0.45 MB/s)
-2026-11-17 16:37:53,849 INFO [NUT-ITC1.LVL-1] scaricati 15.0 / 60.2 MB in 33 s (0.45 MB/s)
-2026-11-17 16:38:04,501 INFO [NUT-ITC1.LVL-1] scaricati 20.0 / 60.2 MB in 44 s (0.46 MB/s)
-2026-11-17 16:38:15,082 INFO [NUT-ITC1.LVL-1] scaricati 25.0 / 60.2 MB in 54 s (0.46 MB/s)
-2026-11-17 16:38:25,740 INFO [NUT-ITC1.LVL-1] scaricati 30.0 / 60.2 MB in 65 s (0.46 MB/s)
-2026-11-17 16:38:36,390 INFO [NUT-ITC1.LVL-1] scaricati 35.0 / 60.2 MB in 76 s (0.46 MB/s)
-2026-11-17 16:38:47,031 INFO [NUT-ITC1.LVL-1] scaricati 40.0 / 60.2 MB in 86 s (0.46 MB/s)
-2026-11-17 16:38:57,701 INFO [NUT-ITC1.LVL-1] scaricati 45.0 / 60.2 MB in 97 s (0.46 MB/s)
-2026-11-17 16:39:10,432 INFO [NUT-ITC1.LVL-1] scaricati 50.0 / 60.2 MB in 110 s (0.46 MB/s)
-2026-11-17 16:39:56,903 INFO [NUT-ITC1.LVL-1] scaricati 55.0 / 60.2 MB in 156 s (0.35 MB/s)
-2026-11-17 16:40:44,291 INFO [NUT-ITC1.LVL-1] scaricati 60.0 / 60.2 MB in 203 s (0.29 MB/s)
-2026-11-17 16:40:46,190 INFO [NUT-ITC1.LVL-1] trasferimento chiuso: 60.2 MB in 205 s
-2026-11-17 16:40:46,190 INFO [NUT-ITC1.LVL-1] download completato (60.2 MB), hash verificato
-2026-11-17 16:41:06,304 INFO [NUT-ITC1.LVL-1] analisi feed: 57 operatori con linee, 1,133 linee, 85,452 corse (55,888 attive 7gg, 45,994 attive 2026-12-01..2026-12-07, 14.2% scadute) in 20 s
-2026-11-17 16:41:06,305 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-01 e 2026-12-07)
-2026-11-17 16:41:06,305 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-01 e 2026-12-07)
-2026-11-17 16:41:06,305 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-01 e 2026-12-07)
-2026-11-17 16:41:06,305 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-01 e 2026-12-07)
-2026-11-17 16:41:06,305 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-01 e 2026-12-07)
-2026-11-17 16:41:06,305 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-01 e 2026-12-07)
-2026-11-17 16:41:06,305 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-01 e 2026-12-07)
-2026-11-17 16:41:06,305 INFO [NUT-ITC1.LVL-2] remoto: 2026-11-17T08:12:12.834+00:00 (IT-CCISS-NeTEx_L2_ITC1_611170300_2026_11_17_09_10_09.xml.zip) | noto: 2026-11-17T08:12:12.834+00:00
 2026-11-17 16:41:06,305 INFO [NUT-ITC1.LVL-2] download https://www.cciss.it/nap/public/api/export/611170300/IT-CCISS-NeTEx_L2_ITC1_611170300_2026_11_17_09_10_09.xml.zip -> /home/runner/work/netex-monitor/netex-monitor/work/PIEMONTE/IT-CCISS-NeTEx_L2_ITC1_611170300_2026_11_17_09_10_09.xml.zip
 2026-11-17 16:41:06,305 INFO [NUT-ITC1.LVL-2] tentativo di download 1/3 (stallo max 90 s, durata max 3600 s)
 2026-11-17 16:41:06,305 INFO [NUT-ITC1.LVL-2] connessione in corso...
@@ -2998,3 +2922,79 @@ RuntimeError: download fallito dopo 3 tentativi: TimeoutError: The read operatio
 2026-12-19 15:36:44,333 INFO [NUT-ITC1.LVL-1] remoto: 2026-12-19T07:47:51.947+00:00 (IT-CCISS-NeTEx_L1_ITC1_612190300_2026_12_19_08_45_57.xml.zip) | noto: 2026-12-19T07:47:51.947+00:00
 2026-12-19 15:36:44,333 INFO [NUT-ITC1.LVL-2] remoto: 2026-12-19T08:46:12.001+00:00 (IT-CCISS-NeTEx_L2_ITC1_612190300_2026_12_19_09_44_34.xml.zip) | noto: 2026-12-19T08:46:12.001+00:00
 2026-12-19 15:36:44,335 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:no_update,L2:no_update ===
+2026-12-20 12:36:24,285 INFO === avvio controllo (dry_run=False, force=False) ===
+2026-12-20 12:36:25,661 INFO API ok: 52 snapshot
+2026-12-20 12:36:25,661 INFO [NUT-ITF3.LVL-1] remoto: 2026-12-19T07:35:59.277+00:00 (IT-CCISS-NeTEx_L1_ITF3_612190300_2026_12_19_08_34_29.xml.zip) | noto: 2026-12-19T07:35:59.277+00:00
+2026-12-20 12:36:25,661 INFO [NUT-ITF3.LVL-2] remoto: 2026-12-13T07:55:18.028+00:00 (IT-CCISS-NeTEx_L2_ITF3_612130300_2026_12_13_08_55_17.xml.zip) | noto: 2026-12-13T07:55:18.028+00:00
+2026-12-20 12:36:25,661 INFO [NUT-ITC1.LVL-1] remoto: 2026-12-20T07:29:34.400+00:00 (IT-CCISS-NeTEx_L1_ITC1_612200300_2026_12_20_08_28_10.xml.zip) | noto: 2026-12-19T07:47:51.947+00:00
+2026-12-20 12:36:25,661 INFO [NUT-ITC1.LVL-1] download https://www.cciss.it/nap/public/api/export/612200300/IT-CCISS-NeTEx_L1_ITC1_612200300_2026_12_20_08_28_10.xml.zip -> /home/runner/work/netex-monitor/netex-monitor/work/PIEMONTE/IT-CCISS-NeTEx_L1_ITC1_612200300_2026_12_20_08_28_10.xml.zip
+2026-12-20 12:36:25,661 INFO [NUT-ITC1.LVL-1] tentativo di download 1/3 (stallo max 90 s, durata max 3600 s)
+2026-12-20 12:36:25,661 INFO [NUT-ITC1.LVL-1] connessione in corso...
+2026-12-20 12:36:32,786 INFO [NUT-ITC1.LVL-1] risposta HTTP 200 dopo 7.1 s | Content-Length=52.9 MB | Content-Type=application/zip
+2026-12-20 12:36:42,652 INFO [NUT-ITC1.LVL-1] scaricati 5.0 / 52.9 MB in 17 s (0.29 MB/s)
+2026-12-20 12:36:52,154 INFO [NUT-ITC1.LVL-1] scaricati 10.0 / 52.9 MB in 26 s (0.38 MB/s)
+2026-12-20 12:37:01,654 INFO [NUT-ITC1.LVL-1] scaricati 15.0 / 52.9 MB in 36 s (0.42 MB/s)
+2026-12-20 12:37:11,074 INFO [NUT-ITC1.LVL-1] scaricati 20.0 / 52.9 MB in 45 s (0.44 MB/s)
+2026-12-20 12:37:20,568 INFO [NUT-ITC1.LVL-1] scaricati 25.0 / 52.9 MB in 55 s (0.46 MB/s)
+2026-12-20 12:37:30,005 INFO [NUT-ITC1.LVL-1] scaricati 30.0 / 52.9 MB in 64 s (0.47 MB/s)
+2026-12-20 12:37:39,454 INFO [NUT-ITC1.LVL-1] scaricati 35.0 / 52.9 MB in 74 s (0.47 MB/s)
+2026-12-20 12:37:48,929 INFO [NUT-ITC1.LVL-1] scaricati 40.0 / 52.9 MB in 83 s (0.48 MB/s)
+2026-12-20 12:37:58,428 INFO [NUT-ITC1.LVL-1] scaricati 45.0 / 52.9 MB in 93 s (0.49 MB/s)
+2026-12-20 12:38:07,839 INFO [NUT-ITC1.LVL-1] scaricati 50.0 / 52.9 MB in 102 s (0.49 MB/s)
+2026-12-20 12:38:13,367 INFO [NUT-ITC1.LVL-1] trasferimento chiuso: 52.9 MB in 108 s
+2026-12-20 12:38:13,367 INFO [NUT-ITC1.LVL-1] download completato (52.9 MB), hash verificato
+2026-12-20 12:38:39,072 INFO [NUT-ITC1.LVL-1] analisi feed: 57 operatori con linee, 1,130 linee, 68,763 corse (46,021 attive 7gg, 36,365 attive 2027-01-03..2027-01-09, 25.9% scadute) in 26 s
+2026-12-20 12:38:39,072 WARNING [NUT-ITC1.LVL-1] orari scaduti: 17,821 corse su 68,763 (26%) non hanno piu' giorni di servizio
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: AMAG ha 518 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: Arriva Italia ha 1,552 corse attive nei prossimi giorni ma 113 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: ASP ha 326 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: Autolinee Giachino S.r.l. ha 365 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: Autolinee Nuova Benese S.r.l. ha 202 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: Autolinee Val Borbera ha 50 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: Azienda Multiservizi Casalese S.p.A. ha 74 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: BUS COMPANY ha 3,427 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: COAS ha 102 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: Consorzio GrandaBus ha 790 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: GUNETTO Autolinee S.r.l. ha 131 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-03 e 2027-01-09)
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-03 e 2027-01-09)
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-03 e 2027-01-09)
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: Nuova S.A.A.R. S.r.l. ha 73 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-03 e 2027-01-09)
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: S.A.C. S.r.l. ha 217 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-03 e 2027-01-09)
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: SAV Autolinee S.r.l. ha 99 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: STAC Autoticino ha 222 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-03 e 2027-01-09)
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: Trotta Bus ha 142 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] orari in scadenza: VI.MU. - VIAGGI F.LLI MUNARO di MUNARO LORENZO E RICCARDO ha 73 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:38:39,073 WARNING [NUT-ITC1.LVL-1] operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-03 e 2027-01-09)
+2026-12-20 12:38:39,073 INFO [NUT-ITC1.LVL-2] remoto: 2026-12-20T08:02:02.935+00:00 (IT-CCISS-NeTEx_L2_ITC1_612200300_2026_12_20_09_00_40.xml.zip) | noto: 2026-12-19T08:46:12.001+00:00
+2026-12-20 12:38:39,073 INFO [NUT-ITC1.LVL-2] download https://www.cciss.it/nap/public/api/export/612200300/IT-CCISS-NeTEx_L2_ITC1_612200300_2026_12_20_09_00_40.xml.zip -> /home/runner/work/netex-monitor/netex-monitor/work/PIEMONTE/IT-CCISS-NeTEx_L2_ITC1_612200300_2026_12_20_09_00_40.xml.zip
+2026-12-20 12:38:39,073 INFO [NUT-ITC1.LVL-2] tentativo di download 1/3 (stallo max 90 s, durata max 3600 s)
+2026-12-20 12:38:39,073 INFO [NUT-ITC1.LVL-2] connessione in corso...
+2026-12-20 12:38:46,785 INFO [NUT-ITC1.LVL-2] risposta HTTP 200 dopo 7.7 s | Content-Length=51.6 MB | Content-Type=application/zip
+2026-12-20 12:38:56,806 INFO [NUT-ITC1.LVL-2] scaricati 5.0 / 51.6 MB in 18 s (0.28 MB/s)
+2026-12-20 12:39:06,460 INFO [NUT-ITC1.LVL-2] scaricati 10.0 / 51.6 MB in 27 s (0.37 MB/s)
+2026-12-20 12:39:16,112 INFO [NUT-ITC1.LVL-2] scaricati 15.0 / 51.6 MB in 37 s (0.40 MB/s)
+2026-12-20 12:39:25,726 INFO [NUT-ITC1.LVL-2] scaricati 20.0 / 51.6 MB in 47 s (0.43 MB/s)
+2026-12-20 12:39:35,341 INFO [NUT-ITC1.LVL-2] scaricati 25.0 / 51.6 MB in 56 s (0.44 MB/s)
+2026-12-20 12:39:44,953 INFO [NUT-ITC1.LVL-2] scaricati 30.0 / 51.6 MB in 66 s (0.46 MB/s)
+2026-12-20 12:39:54,611 INFO [NUT-ITC1.LVL-2] scaricati 35.0 / 51.6 MB in 76 s (0.46 MB/s)
+2026-12-20 12:40:04,212 INFO [NUT-ITC1.LVL-2] scaricati 40.0 / 51.6 MB in 85 s (0.47 MB/s)
+2026-12-20 12:40:13,864 INFO [NUT-ITC1.LVL-2] scaricati 45.0 / 51.6 MB in 95 s (0.47 MB/s)
+2026-12-20 12:40:23,478 INFO [NUT-ITC1.LVL-2] scaricati 50.0 / 51.6 MB in 104 s (0.48 MB/s)
+2026-12-20 12:40:26,612 INFO [NUT-ITC1.LVL-2] trasferimento chiuso: 51.6 MB in 108 s
+2026-12-20 12:40:26,612 INFO [NUT-ITC1.LVL-2] download completato (51.6 MB), hash verificato
+2026-12-20 12:40:51,543 INFO [NUT-ITC1.LVL-2] analisi feed: 21 operatori con linee, 608 linee, 59,902 corse (40,082 attive 7gg, 36,365 attive 2027-01-03..2027-01-09, 24.9% scadute) in 25 s
+2026-12-20 12:40:51,543 WARNING [NUT-ITC1.LVL-2] orari scaduti: 14,904 corse su 59,902 (25%) non hanno piu' giorni di servizio
+2026-12-20 12:40:51,543 WARNING [NUT-ITC1.LVL-2] orari in scadenza: AMAG ha 518 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:40:51,543 WARNING [NUT-ITC1.LVL-2] orari in scadenza: Arriva Italia ha 1,552 corse attive nei prossimi giorni ma 113 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:40:51,544 WARNING [NUT-ITC1.LVL-2] orari in scadenza: ASP ha 326 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:40:51,544 WARNING [NUT-ITC1.LVL-2] orari in scadenza: Azienda Multiservizi Casalese S.p.A. ha 74 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:40:51,544 WARNING [NUT-ITC1.LVL-2] operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-03 e 2027-01-09)
+2026-12-20 12:40:51,544 WARNING [NUT-ITC1.LVL-2] operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-03 e 2027-01-09)
+2026-12-20 12:40:51,544 WARNING [NUT-ITC1.LVL-2] orari in scadenza: VI.MU. - VIAGGI F.LLI MUNARO di MUNARO LORENZO E RICCARDO ha 73 corse attive nei prossimi giorni ma 0 tra 2027-01-03 e 2027-01-09
+2026-12-20 12:40:51,544 WARNING [NUT-ITC1.LVL-1] contenuto: 36,365 corse attive a 2-3 settimane vs baseline 45,994 (-21%)
+2026-12-20 12:40:51,544 WARNING [NUT-ITC1.LVL-2] contenuto: 36,365 corse attive a 2-3 settimane vs baseline 45,994 (-21%)
+2026-12-20 12:40:51,556 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:feed_warning,L2:feed_warning ===
