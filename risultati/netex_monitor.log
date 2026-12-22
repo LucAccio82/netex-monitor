@@ -1,10 +1,3 @@
-2026-11-20 16:02:13,250 INFO [NUT-ITC1.LVL-2] scaricati 40.0 / 56.5 MB in 151 s (0.27 MB/s)
-2026-11-20 16:02:38,370 INFO [NUT-ITC1.LVL-2] scaricati 45.0 / 56.5 MB in 176 s (0.26 MB/s)
-2026-11-20 16:03:03,531 INFO [NUT-ITC1.LVL-2] scaricati 50.0 / 56.5 MB in 201 s (0.25 MB/s)
-2026-11-20 16:03:28,715 INFO [NUT-ITC1.LVL-2] scaricati 55.0 / 56.5 MB in 226 s (0.24 MB/s)
-2026-11-20 16:03:36,492 INFO [NUT-ITC1.LVL-2] trasferimento chiuso: 56.5 MB in 234 s
-2026-11-20 16:03:36,492 INFO [NUT-ITC1.LVL-2] download completato (56.5 MB), hash verificato
-2026-11-20 16:03:56,252 INFO [NUT-ITC1.LVL-2] analisi feed: 21 operatori con linee, 611 linee, 70,616 corse (50,200 attive 7gg, 39,460 attive 2026-12-04..2026-12-10, 5.9% scadute) in 20 s
 2026-11-20 16:03:56,253 WARNING [NUT-ITC1.LVL-2] operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-04 e 2026-12-10)
 2026-11-20 16:03:56,253 WARNING [NUT-ITC1.LVL-2] operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2026-12-04 e 2026-12-10)
 2026-11-20 16:03:56,258 WARNING [NUT-ITC1] incoerenza livelli: ACTP S.r.l. ha 13 corse attive in L1 e nessuna in L2
@@ -2998,3 +2991,10 @@ urllib.error.URLError: <urlopen error timed out>
 2026-12-22 15:05:29,641 WARNING [NUT-ITC1.LVL-1] contenuto: 36,489 corse attive a 2-3 settimane vs baseline 45,994 (-21%)
 2026-12-22 15:05:29,641 WARNING [NUT-ITC1.LVL-2] contenuto: 36,489 corse attive a 2-3 settimane vs baseline 45,994 (-21%)
 2026-12-22 15:05:29,651 INFO === fine: Campania=L1:feed_warning,L2:no_update; Piemonte=L1:feed_warning,L2:feed_warning ===
+2026-12-22 17:41:15,542 INFO === avvio controllo (dry_run=False, force=False) ===
+2026-12-22 17:41:16,629 INFO API ok: 52 snapshot
+2026-12-22 17:41:16,630 INFO [NUT-ITF3.LVL-1] remoto: 2026-12-22T07:35:43.613+00:00 (IT-CCISS-NeTEx_L1_ITF3_612220301_2026_12_22_08_34_22.xml.zip) | noto: 2026-12-22T07:35:43.613+00:00
+2026-12-22 17:41:16,630 INFO [NUT-ITF3.LVL-2] remoto: 2026-12-13T07:55:18.028+00:00 (IT-CCISS-NeTEx_L2_ITF3_612130300_2026_12_13_08_55_17.xml.zip) | noto: 2026-12-13T07:55:18.028+00:00
+2026-12-22 17:41:16,630 INFO [NUT-ITC1.LVL-1] remoto: 2026-12-22T07:48:59.746+00:00 (IT-CCISS-NeTEx_L1_ITC1_612220301_2026_12_22_08_46_51.xml.zip) | noto: 2026-12-22T07:48:59.746+00:00
+2026-12-22 17:41:16,630 INFO [NUT-ITC1.LVL-2] remoto: 2026-12-22T08:45:22.126+00:00 (IT-CCISS-NeTEx_L2_ITC1_612220301_2026_12_22_09_43_14.xml.zip) | noto: 2026-12-22T08:45:22.126+00:00
+2026-12-22 17:41:16,635 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:no_update,L2:no_update ===

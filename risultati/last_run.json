@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-22T14:19:56",
+  "run_at": "2026-12-22T17:41:15",
   "dry_run": false,
   "regions": [
     {
@@ -24,20 +24,15 @@
         }
       },
       "notes": [],
-      "consistency_warnings": [
-        "incoerenza livelli: A.T.C. AZIENDA TRASPORTI CAMPANI S.R.L. ha 67 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: AIR CAMPANIA ha 5,441 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: AZIENDA NAPOLETANA MOBILITÀ ha 23,765 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: BUSITALIA CAMPANIA ha 2,431 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: ENTE  AUTONOMO VOLTURNO ha 865 corse attive in L1 e nessuna in L2"
-      ],
+      "consistency_warnings": [],
       "levels": [
         {
           "level": 1,
           "snapshot_id": "NUT-ITF3.LVL-1",
-          "status": "feed_warning",
+          "status": "no_update",
           "remote_modification_time": "2026-12-22T07:35:43.613+00:00",
           "remote_file": "IT-CCISS-NeTEx_L1_ITF3_612220301_2026_12_22_08_34_22.xml.zip",
+          "current_file": "IT-CCISS-NeTEx_L1_ITF3_612220301_2026_12_22_08_34_22.xml.zip",
           "feed": {
             "ref_date": "2026-12-22",
             "windows": {
@@ -59,19 +54,11 @@
             "sj_expired_pct": 4.6,
             "operators_with_lines": 9
           },
-          "operators_attention": {},
-          "baseline_delta": {
-            "baseline": 67212,
-            "current": 34238,
-            "change_pct": -49.1
-          },
-          "warnings": [
-            "orari in scadenza: ALILAURO ha 13,898 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: CO.SA.T. SOCIETÀ CONSORTILE A R. L. ha 1,029 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: ENTE  AUTONOMO VOLTURNO ha 8,090 corse attive nei prossimi giorni ma 865 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: SICUREZZA TRASPORTI AUTOLINEE SITA SUD SRL ha 2,933 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "contenuto: 34,238 corse attive a 2-3 settimane vs baseline 67,212 (-49%)"
-          ]
+          "transit_stats": {
+            "stops": 26847,
+            "patterns": 6173,
+            "fonte": "build manuale di Luca, 17/11/2026"
+          }
         },
         {
           "level": 2,
@@ -140,9 +127,10 @@
         {
           "level": 1,
           "snapshot_id": "NUT-ITC1.LVL-1",
-          "status": "feed_warning",
+          "status": "no_update",
           "remote_modification_time": "2026-12-22T07:48:59.746+00:00",
           "remote_file": "IT-CCISS-NeTEx_L1_ITC1_612220301_2026_12_22_08_46_51.xml.zip",
+          "current_file": "IT-CCISS-NeTEx_L1_ITC1_612220301_2026_12_22_08_46_51.xml.zip",
           "feed": {
             "ref_date": "2026-12-22",
             "windows": {
@@ -164,47 +152,15 @@
             "sj_expired_pct": 27.1,
             "operators_with_lines": 57
           },
-          "operators_attention": {},
-          "baseline_delta": {
-            "baseline": 45994,
-            "current": 36489,
-            "change_pct": -20.7
-          },
-          "warnings": [
-            "orari scaduti: 18,624 corse su 68,753 (27%) non hanno piu' giorni di servizio",
-            "operatore senza servizio attivo: AMAG (16 linee, 518 corse, 518 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "orari in scadenza: Arriva Italia ha 1,644 corse attive nei prossimi giorni ma 205 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: ASP ha 326 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: Autolinee Giachino S.r.l. ha 357 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: Autolinee Nuova Benese S.r.l. ha 198 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: Autolinee Val Borbera ha 50 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: Azienda Multiservizi Casalese S.p.A. ha 74 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: BUS COMPANY ha 3,394 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: COAS ha 85 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: Consorzio GrandaBus ha 757 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: GUNETTO Autolinee S.r.l. ha 131 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "operatore senza servizio attivo: ITA (2 linee, 56 corse, 56 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "operatore senza servizio attivo: LUFTHANSA (4 linee, 50 corse, 50 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "operatore senza servizio attivo: Nav lago maggiore (69 linee, 735 corse, 735 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "orari in scadenza: Nuova S.A.A.R. S.r.l. ha 73 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "operatore senza servizio attivo: RYANAIR (62 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "orari in scadenza: S.A.C. S.r.l. ha 217 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "orari in scadenza: SAV Autolinee S.r.l. ha 97 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: STAC Autoticino ha 216 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "orari in scadenza: Trotta Bus ha 138 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: VI.MU. - VIAGGI F.LLI MUNARO di MUNARO LORENZO E RICCARDO ha 72 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "operatore senza servizio attivo: WIZZ AIR (20 linee, 148 corse, 148 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "contenuto: 36,489 corse attive a 2-3 settimane vs baseline 45,994 (-21%)"
-          ]
+          "transit_stats": null
         },
         {
           "level": 2,
           "snapshot_id": "NUT-ITC1.LVL-2",
-          "status": "feed_warning",
+          "status": "no_update",
           "remote_modification_time": "2026-12-22T08:45:22.126+00:00",
           "remote_file": "IT-CCISS-NeTEx_L2_ITC1_612220301_2026_12_22_09_43_14.xml.zip",
+          "current_file": "IT-CCISS-NeTEx_L2_ITC1_612220301_2026_12_22_09_43_14.xml.zip",
           "feed": {
             "ref_date": "2026-12-22",
             "windows": {
@@ -226,23 +182,17 @@
             "sj_expired_pct": 26.0,
             "operators_with_lines": 21
           },
-          "operators_attention": {},
-          "baseline_delta": {
-            "baseline": 45994,
-            "current": 36489,
-            "change_pct": -20.7
-          },
-          "warnings": [
-            "orari scaduti: 15,597 corse su 59,892 (26%) non hanno piu' giorni di servizio",
-            "operatore senza servizio attivo: AMAG (16 linee, 518 corse, 518 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "orari in scadenza: Arriva Italia ha 1,644 corse attive nei prossimi giorni ma 205 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: ASP ha 326 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "orari in scadenza: Azienda Multiservizi Casalese S.p.A. ha 74 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-05 e 2027-01-11)",
-            "orari in scadenza: VI.MU. - VIAGGI F.LLI MUNARO di MUNARO LORENZO E RICCARDO ha 72 corse attive nei prossimi giorni ma 0 tra 2027-01-05 e 2027-01-11",
-            "contenuto: 36,489 corse attive a 2-3 settimane vs baseline 45,994 (-21%)"
-          ]
+          "transit_stats": {
+            "stops": 19378,
+            "patterns": 4763,
+            "constrained_transfers": 0,
+            "vertices": 2838011,
+            "edges": 7316650,
+            "patterns_removed": 873,
+            "patterns_total_in_feed": 5636,
+            "isolated_stops": 126,
+            "transfers": 332947
+          }
         }
       ]
     }
