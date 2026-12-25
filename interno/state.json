@@ -135,11 +135,11 @@
     }
   },
   "NUT-ITC1.LVL-2": {
-    "modification_time": "2026-12-24T07:56:34.620+00:00",
-    "file": "IT-CCISS-NeTEx_L2_ITC1_612240300_2026_12_24_08_55_08.xml.zip",
-    "sha256": "56813ff146f2a43e1e00a13b80aed039d2f7c065a07078fa0b5f0c5191088143",
+    "modification_time": "2026-12-25T07:51:47.186+00:00",
+    "file": "IT-CCISS-NeTEx_L2_ITC1_612250300_2026_12_25_08_50_36.xml.zip",
+    "sha256": "ebea12f03939b1305a71776d8c5df32a94a25c03f3146be79e3d87e041dcfbd8",
     "last_status": "feed_warning",
-    "checked_at": "2026-12-24T14:12:15",
+    "checked_at": "2026-12-25T14:22:48",
     "transit_stats": {
       "stops": 19378,
       "patterns": 4763,
@@ -152,61 +152,60 @@
       "transfers": 332947
     },
     "feed": {
-      "ref_date": "2026-12-24",
+      "ref_date": "2026-12-25",
       "windows": {
         "now": [
-          "2026-12-24",
-          "2026-12-30"
+          "2026-12-25",
+          "2026-12-31"
         ],
         "horizon": [
-          "2027-01-07",
-          "2027-01-13"
+          "2027-01-08",
+          "2027-01-14"
         ]
       },
       "lines": 607,
       "stop_places": 19404,
       "service_journeys": 48264,
-      "sj_active_now": 35839,
+      "sj_active_now": 36325,
       "sj_active_horizon": 36480,
-      "sj_expired": 6663,
-      "sj_expired_pct": 13.8,
+      "sj_expired": 6699,
+      "sj_expired_pct": 13.9,
       "operators_with_lines": 21
     },
     "warnings": [
-      "operatore senza servizio attivo: AMAG (16 linee, 518 corse, 518 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-07 e 2027-01-13)",
-      "orari in scadenza: Arriva Italia ha 1,359 corse attive nei prossimi giorni ma 205 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: ASP ha 326 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: Azienda Multiservizi Casalese S.p.A. ha 74 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-07 e 2027-01-13)",
-      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-07 e 2027-01-13)",
-      "orari in scadenza: VI.MU. - VIAGGI F.LLI MUNARO di MUNARO LORENZO E RICCARDO ha 66 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
+      "operatore senza servizio attivo: AMAG (16 linee, 518 corse, 518 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-08 e 2027-01-14)",
+      "orari in scadenza: Arriva Italia ha 1,349 corse attive nei prossimi giorni ma 205 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: ASP ha 326 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: Azienda Multiservizi Casalese S.p.A. ha 74 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-08 e 2027-01-14)",
+      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-08 e 2027-01-14)",
       "contenuto: 36,480 corse attive a 2-3 settimane vs baseline 45,994 (-21%)"
     ],
-    "warnings_date": "2026-12-24",
+    "warnings_date": "2026-12-25",
     "operator_stats": {
-      "file": "IT-CCISS-NeTEx_L2_ITC1_612240300_2026_12_24_08_55_08.xml.zip",
-      "seconds": 14,
-      "ref_date": "2026-12-24",
+      "file": "IT-CCISS-NeTEx_L2_ITC1_612250300_2026_12_25_08_50_36.xml.zip",
+      "seconds": 26,
+      "ref_date": "2026-12-25",
       "windows": {
         "now": [
-          "2026-12-24",
-          "2026-12-30"
+          "2026-12-25",
+          "2026-12-31"
         ],
         "horizon": [
-          "2027-01-07",
-          "2027-01-13"
+          "2027-01-08",
+          "2027-01-14"
         ]
       },
       "totals": {
         "Line": 607,
         "StopPlace": 19404,
         "ServiceJourney": 48264,
-        "sj_active_now": 35839,
+        "sj_active_now": 36325,
         "sj_active_horizon": 36480,
-        "sj_expired": 6663,
+        "sj_expired": 6699,
         "DayType": 4560,
         "unattributed_sj": 0,
-        "sj_expired_pct": 13.8
+        "sj_expired_pct": 13.9
       },
       "operators": {
         "IT:ITC1:Operator:_Business_Owner_at_Location": {
@@ -316,9 +315,9 @@
           ],
           "lines": 30,
           "service_journeys": 1652,
-          "sj_active_now": 1359,
+          "sj_active_now": 1349,
           "sj_active_horizon": 205,
-          "sj_expired": 293,
+          "sj_expired": 303,
           "modes": {
             "bus": 30
           }
@@ -562,9 +561,9 @@
           ],
           "lines": 1,
           "service_journeys": 4,
-          "sj_active_now": 4,
+          "sj_active_now": 0,
           "sj_active_horizon": 0,
-          "sj_expired": 0,
+          "sj_expired": 4,
           "modes": {
             "bus": 1
           }
@@ -708,7 +707,7 @@
           ],
           "lines": 296,
           "service_journeys": 37857,
-          "sj_active_now": 31156,
+          "sj_active_now": 31678,
           "sj_active_horizon": 32412,
           "sj_expired": 2391,
           "modes": {
@@ -1110,9 +1109,9 @@
           ],
           "lines": 15,
           "service_journeys": 77,
-          "sj_active_now": 66,
+          "sj_active_now": 44,
           "sj_active_horizon": 0,
-          "sj_expired": 11,
+          "sj_expired": 33,
           "modes": {
             "bus": 15
           }
@@ -1406,79 +1405,76 @@
     }
   },
   "NUT-ITC1.LVL-1": {
-    "modification_time": "2026-12-24T07:15:23.538+00:00",
-    "file": "IT-CCISS-NeTEx_L1_ITC1_612240300_2026_12_24_08_14_18.xml.zip",
-    "sha256": "226e403febf116930394438431fd0e522c5b367275cd5ec60f989505069d36ac",
+    "modification_time": "2026-12-25T07:17:30.831+00:00",
+    "file": "IT-CCISS-NeTEx_L1_ITC1_612250300_2026_12_25_08_16_25.xml.zip",
+    "sha256": "59e6a5a869cb740aea9ad7c5632fa0f09bafab85d31d28bfe59d9013e4664d42",
     "last_status": "feed_warning",
-    "checked_at": "2026-12-24T14:12:15",
+    "checked_at": "2026-12-25T14:22:48",
     "transit_stats": null,
     "feed": {
-      "ref_date": "2026-12-24",
+      "ref_date": "2026-12-25",
       "windows": {
         "now": [
-          "2026-12-24",
-          "2026-12-30"
+          "2026-12-25",
+          "2026-12-31"
         ],
         "horizon": [
-          "2027-01-07",
-          "2027-01-13"
+          "2027-01-08",
+          "2027-01-14"
         ]
       },
       "lines": 1189,
       "stop_places": 30057,
       "service_journeys": 57949,
-      "sj_active_now": 41405,
-      "sj_active_horizon": 37849,
-      "sj_expired": 10168,
-      "sj_expired_pct": 17.5,
+      "sj_active_now": 41959,
+      "sj_active_horizon": 37832,
+      "sj_expired": 10212,
+      "sj_expired_pct": 17.6,
       "operators_with_lines": 62
     },
     "warnings": [
-      "operatore sparito: DAN AIR (2 linee, 0 corse attive nello snapshot precedente)",
-      "operatore sparito: LUFTHANSA (4 linee, 0 corse attive nello snapshot precedente)",
-      "operatore senza servizio attivo: AMAG (16 linee, 518 corse, 518 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-07 e 2027-01-13)",
-      "orari in scadenza: Arriva Italia ha 1,359 corse attive nei prossimi giorni ma 205 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: ASP ha 326 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: Autolinee Giachino S.r.l. ha 255 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: Autolinee Nuova Benese S.r.l. ha 137 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: Azienda Multiservizi Casalese S.p.A. ha 74 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: BUS COMPANY ha 2,243 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: Consorzio GrandaBus ha 629 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: GUNETTO Autolinee S.r.l. ha 79 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: S.A.C. S.r.l. ha 175 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-07 e 2027-01-13)",
-      "orari in scadenza: SAV Autolinee S.r.l. ha 54 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: STAC Autoticino ha 114 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-07 e 2027-01-13)",
-      "orari in scadenza: Trotta Bus ha 117 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "orari in scadenza: VI.MU. - VIAGGI F.LLI MUNARO di MUNARO LORENZO E RICCARDO ha 66 corse attive nei prossimi giorni ma 0 tra 2027-01-07 e 2027-01-13",
-      "contenuto: 37,849 corse attive a 2-3 settimane vs baseline 45,994 (-18%)"
+      "operatore senza servizio attivo: AMAG (16 linee, 518 corse, 518 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-08 e 2027-01-14)",
+      "orari in scadenza: Arriva Italia ha 1,349 corse attive nei prossimi giorni ma 205 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: ASP ha 326 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: Autolinee Giachino S.r.l. ha 255 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: Autolinee Nuova Benese S.r.l. ha 137 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: Azienda Multiservizi Casalese S.p.A. ha 74 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: BUS COMPANY ha 2,243 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: Consorzio GrandaBus ha 629 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: GUNETTO Autolinee S.r.l. ha 79 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: S.A.C. S.r.l. ha 175 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-08 e 2027-01-14)",
+      "orari in scadenza: SAV Autolinee S.r.l. ha 54 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "orari in scadenza: STAC Autoticino ha 114 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-08 e 2027-01-14)",
+      "orari in scadenza: Trotta Bus ha 117 corse attive nei prossimi giorni ma 0 tra 2027-01-08 e 2027-01-14",
+      "contenuto: 37,832 corse attive a 2-3 settimane vs baseline 45,994 (-18%)"
     ],
-    "warnings_date": "2026-12-24",
+    "warnings_date": "2026-12-25",
     "operator_stats": {
-      "file": "IT-CCISS-NeTEx_L1_ITC1_612240300_2026_12_24_08_14_18.xml.zip",
-      "seconds": 14,
-      "ref_date": "2026-12-24",
+      "file": "IT-CCISS-NeTEx_L1_ITC1_612250300_2026_12_25_08_16_25.xml.zip",
+      "seconds": 28,
+      "ref_date": "2026-12-25",
       "windows": {
         "now": [
-          "2026-12-24",
-          "2026-12-30"
+          "2026-12-25",
+          "2026-12-31"
         ],
         "horizon": [
-          "2027-01-07",
-          "2027-01-13"
+          "2027-01-08",
+          "2027-01-14"
         ]
       },
       "totals": {
         "Line": 1189,
         "StopPlace": 30057,
         "ServiceJourney": 57949,
-        "sj_active_now": 41405,
-        "sj_active_horizon": 37849,
-        "sj_expired": 10168,
+        "sj_active_now": 41959,
+        "sj_active_horizon": 37832,
+        "sj_expired": 10212,
         "DayType": 11160,
         "unattributed_sj": 0,
-        "sj_expired_pct": 17.5
+        "sj_expired_pct": 17.6
       },
       "operators": {
         "IT:ITC1:Operator:_Business_Owner_at_Location": {
@@ -1685,9 +1681,9 @@
           ],
           "lines": 30,
           "service_journeys": 1652,
-          "sj_active_now": 1359,
+          "sj_active_now": 1349,
           "sj_active_horizon": 205,
-          "sj_expired": 293,
+          "sj_expired": 303,
           "modes": {
             "bus": 30
           }
@@ -1888,7 +1884,7 @@
           "lines": 2,
           "service_journeys": 42,
           "sj_active_now": 20,
-          "sj_active_horizon": 22,
+          "sj_active_horizon": 16,
           "sj_expired": 4,
           "modes": {
             "bus": 2
@@ -2053,9 +2049,9 @@
           ],
           "lines": 1,
           "service_journeys": 4,
-          "sj_active_now": 4,
+          "sj_active_now": 0,
           "sj_active_horizon": 0,
-          "sj_expired": 0,
+          "sj_expired": 4,
           "modes": {
             "bus": 1
           }
@@ -2317,7 +2313,7 @@
           ],
           "lines": 296,
           "service_journeys": 37857,
-          "sj_active_now": 31156,
+          "sj_active_now": 31678,
           "sj_active_horizon": 32412,
           "sj_expired": 2391,
           "modes": {
@@ -2413,7 +2409,7 @@
           "lines": 2,
           "service_journeys": 52,
           "sj_active_now": 25,
-          "sj_active_horizon": 23,
+          "sj_active_horizon": 19,
           "sj_expired": 0,
           "modes": {
             "bus": 2
@@ -2477,7 +2473,7 @@
           "lines": 4,
           "service_journeys": 76,
           "sj_active_now": 40,
-          "sj_active_horizon": 40,
+          "sj_active_horizon": 39,
           "sj_expired": 12,
           "modes": {
             "bus": 4
@@ -2576,7 +2572,7 @@
           ],
           "lines": 67,
           "service_journeys": 717,
-          "sj_active_now": 647,
+          "sj_active_now": 669,
           "sj_active_horizon": 587,
           "sj_expired": 8,
           "modes": {
@@ -2728,9 +2724,9 @@
           ],
           "lines": 78,
           "service_journeys": 780,
-          "sj_active_now": 454,
+          "sj_active_now": 502,
           "sj_active_horizon": 366,
-          "sj_expired": 88,
+          "sj_expired": 94,
           "modes": {
             "bus": 78
           }
@@ -3019,9 +3015,9 @@
           ],
           "lines": 15,
           "service_journeys": 77,
-          "sj_active_now": 66,
+          "sj_active_now": 44,
           "sj_active_horizon": 0,
-          "sj_expired": 11,
+          "sj_expired": 33,
           "modes": {
             "bus": 15
           }
@@ -3084,7 +3080,7 @@
           "lines": 4,
           "service_journeys": 81,
           "sj_active_now": 28,
-          "sj_active_horizon": 18,
+          "sj_active_horizon": 16,
           "sj_expired": 13,
           "modes": {
             "bus": 4
@@ -3097,9 +3093,9 @@
           ],
           "lines": 32,
           "service_journeys": 279,
-          "sj_active_now": 161,
-          "sj_active_horizon": 125,
-          "sj_expired": 43,
+          "sj_active_now": 159,
+          "sj_active_horizon": 123,
+          "sj_expired": 45,
           "modes": {
             "bus": 32
           }
@@ -3126,7 +3122,7 @@
           "lines": 12,
           "service_journeys": 24,
           "sj_active_now": 6,
-          "sj_active_horizon": 6,
+          "sj_active_horizon": 4,
           "sj_expired": 2,
           "modes": {
             "bus": 12
@@ -3154,14 +3150,14 @@
         "incoerenza livelli: AEROITALIA ha 12 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: AIR BALTIC ha 2 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: AIR FRANCE ha 42 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: BA EUROFLYER ha 22 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: BA EUROFLYER ha 16 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: EASYJET AIRLINE ha 8 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: FINNAIR ha 2 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: IBERIA AIRLINES ha 14 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: ITA AIRWAYS ha 56 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: JET2.COM ha 10 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: KLM ha 23 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: LUFTHANSA - AIR DOLOMITI ha 40 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: KLM ha 19 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: LUFTHANSA - AIR DOLOMITI ha 39 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: Nav lago maggiore ha 587 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: ROYAL AIR MAROC ha 8 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: RYANAIR ha 366 corse attive in L1 e nessuna in L2",
@@ -3169,12 +3165,12 @@
         "incoerenza livelli: SCANDINAVIAN ha 2 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: TURKISH AIRLINES ha 14 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: VOLOTEA ha 4 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: VUELING AIRLINES ha 18 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: WIZZ AIR ha 125 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: VUELING AIRLINES ha 16 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: WIZZ AIR ha 123 corse attive in L1 e nessuna in L2",
         "incoerenza livelli: WIZZ AIR ha 4 corse attive in L1 e nessuna in L2",
-        "incoerenza livelli: WIZZ AIR ha 6 corse attive in L1 e nessuna in L2"
+        "incoerenza livelli: WIZZ AIR ha 4 corse attive in L1 e nessuna in L2"
       ],
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     }
   }
 }
