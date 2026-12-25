@@ -1,10 +1,3 @@
-2026-11-25 17:44:17,212 INFO [NUT-ITC1.LVL-1] tentativo di download 2/3 (stallo max 90 s, durata max 3600 s)
-2026-11-25 17:44:17,213 INFO [NUT-ITC1.LVL-1] connessione in corso...
-2026-11-25 17:44:19,830 INFO [NUT-ITC1.LVL-1] risposta HTTP 200 dopo 2.6 s | Content-Length=57.4 MB | Content-Type=application/zip
-2026-11-25 17:44:33,998 INFO [NUT-ITC1.LVL-1] scaricati 5.0 / 57.4 MB in 17 s (0.30 MB/s)
-2026-11-25 17:46:16,751 INFO [NUT-ITC1.LVL-1] scaricati 10.0 / 57.4 MB in 120 s (0.08 MB/s)
-2026-11-25 17:51:32,888 INFO [NUT-ITC1.LVL-1] scaricati 15.0 / 57.4 MB in 436 s (0.03 MB/s)
-2026-11-25 17:55:42,969 INFO [NUT-ITC1.LVL-1] scaricati 20.0 / 57.4 MB in 686 s (0.03 MB/s)
 2026-11-25 18:00:45,570 INFO [NUT-ITC1.LVL-1] scaricati 25.0 / 57.4 MB in 988 s (0.03 MB/s)
 2026-11-25 18:04:55,022 INFO [NUT-ITC1.LVL-1] scaricati 30.0 / 57.4 MB in 1238 s (0.02 MB/s)
 2026-11-25 18:07:53,153 INFO [NUT-ITC1.LVL-1] scaricati 35.0 / 57.4 MB in 1416 s (0.02 MB/s)
@@ -2998,3 +2991,10 @@ urllib.error.URLError: <urlopen error timed out>
 2026-12-25 14:22:48,901 WARNING [NUT-ITC1] incoerenza livelli: WIZZ AIR ha 4 corse attive in L1 e nessuna in L2
 2026-12-25 14:22:48,902 WARNING [NUT-ITC1] incoerenza livelli: WIZZ AIR ha 4 corse attive in L1 e nessuna in L2
 2026-12-25 14:22:48,909 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:feed_warning,L2:feed_warning ===
+2026-12-25 17:23:33,134 INFO === avvio controllo (dry_run=False, force=False) ===
+2026-12-25 17:23:34,222 INFO API ok: 52 snapshot
+2026-12-25 17:23:34,223 INFO [NUT-ITF3.LVL-1] remoto: 2026-12-24T07:07:29.232+00:00 (IT-CCISS-NeTEx_L1_ITF3_612240300_2026_12_24_08_06_21.xml.zip) | noto: 2026-12-24T07:07:29.232+00:00
+2026-12-25 17:23:34,223 INFO [NUT-ITF3.LVL-2] remoto: 2026-12-13T07:55:18.028+00:00 (IT-CCISS-NeTEx_L2_ITF3_612130300_2026_12_13_08_55_17.xml.zip) | noto: 2026-12-13T07:55:18.028+00:00
+2026-12-25 17:23:34,223 INFO [NUT-ITC1.LVL-1] remoto: 2026-12-25T07:17:30.831+00:00 (IT-CCISS-NeTEx_L1_ITC1_612250300_2026_12_25_08_16_25.xml.zip) | noto: 2026-12-25T07:17:30.831+00:00
+2026-12-25 17:23:34,223 INFO [NUT-ITC1.LVL-2] remoto: 2026-12-25T07:51:47.186+00:00 (IT-CCISS-NeTEx_L2_ITC1_612250300_2026_12_25_08_50_36.xml.zip) | noto: 2026-12-25T07:51:47.186+00:00
+2026-12-25 17:23:34,280 INFO === fine: Campania=L1:no_update,L2:no_update; Piemonte=L1:no_update,L2:no_update ===
