@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-31T18:13:17",
+  "run_at": "2027-01-01T15:08:25",
   "dry_run": false,
   "regions": [
     {
@@ -24,41 +24,54 @@
         }
       },
       "notes": [],
-      "consistency_warnings": [],
+      "consistency_warnings": [
+        "incoerenza livelli: A.T.C. AZIENDA TRASPORTI CAMPANI S.R.L. ha 67 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: AIR CAMPANIA ha 5,122 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: AZIENDA NAPOLETANA MOBILITÀ ha 27,979 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: BUSITALIA CAMPANIA ha 3,749 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: ENTE  AUTONOMO VOLTURNO ha 8,359 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: SICUREZZA TRASPORTI AUTOLINEE SITA SUD SRL ha 4,816 corse attive in L1 e nessuna in L2"
+      ],
       "levels": [
         {
           "level": 1,
           "snapshot_id": "NUT-ITF3.LVL-1",
-          "status": "no_update",
-          "remote_modification_time": "2026-12-30T07:47:50.945+00:00",
-          "remote_file": "IT-CCISS-NeTEx_L1_ITF3_612300301_2026_12_30_08_46_22.xml.zip",
-          "current_file": "IT-CCISS-NeTEx_L1_ITF3_612300301_2026_12_30_08_46_22.xml.zip",
+          "status": "feed_warning",
+          "remote_modification_time": "2027-01-01T07:29:29.844+00:00",
+          "remote_file": "IT-CCISS-NeTEx_L1_ITF3_701010300_2027_01_01_08_28_10.xml.zip",
           "feed": {
-            "ref_date": "2026-12-30",
+            "ref_date": "2027-01-01",
             "windows": {
               "now": [
-                "2026-12-30",
-                "2027-01-05"
+                "2027-01-01",
+                "2027-01-07"
               ],
               "horizon": [
-                "2027-01-13",
-                "2027-01-19"
+                "2027-01-15",
+                "2027-01-21"
               ]
             },
             "lines": 696,
             "stop_places": 21475,
             "service_journeys": 88747,
-            "sj_active_now": 70903,
-            "sj_active_horizon": 51728,
-            "sj_expired": 8749,
-            "sj_expired_pct": 9.9,
+            "sj_active_now": 56105,
+            "sj_active_horizon": 51727,
+            "sj_expired": 28689,
+            "sj_expired_pct": 32.3,
             "operators_with_lines": 9
           },
-          "transit_stats": {
-            "stops": 26847,
-            "patterns": 6173,
-            "fonte": "build manuale di Luca, 17/11/2026"
-          }
+          "operators_attention": {},
+          "baseline_delta": {
+            "baseline": 67212,
+            "current": 51727,
+            "change_pct": -23.0
+          },
+          "warnings": [
+            "orari scaduti: 28,689 corse su 88,747 (32%) non hanno piu' giorni di servizio",
+            "operatore senza servizio attivo: ALILAURO (8 linee, 13,898 corse, 13,898 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: CO.SA.T. SOCIETÀ CONSORTILE A R. L. (98 linee, 1,056 corse, 1,056 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "contenuto: 51,727 corse attive a 2-3 settimane vs baseline 67,212 (-23%)"
+          ]
         },
         {
           "level": 2,
@@ -122,77 +135,129 @@
         }
       },
       "notes": [],
-      "consistency_warnings": [],
+      "consistency_warnings": [
+        "incoerenza livelli: AER LINGUS ha 2 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: AEROITALIA ha 12 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: AIR BALTIC ha 2 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: AIR FRANCE ha 42 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: BA EUROFLYER ha 14 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: EASYJET AIRLINE ha 10 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: FINNAIR ha 2 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: IBERIA AIRLINES ha 14 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: ITA AIRWAYS ha 56 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: JET2.COM ha 10 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: KLM ha 21 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: LOT ha 2 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: LUFTHANSA - AIR DOLOMITI ha 42 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: Nav lago maggiore ha 587 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: ROYAL AIR MAROC ha 6 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: RYANAIR ha 366 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: RYANAIR ha 2 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: SCANDINAVIAN ha 2 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: TURKISH AIRLINES ha 14 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: VOLOTEA ha 4 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: VUELING AIRLINES ha 24 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: WIZZ AIR ha 114 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: WIZZ AIR ha 4 corse attive in L1 e nessuna in L2",
+        "incoerenza livelli: WIZZ AIR ha 18 corse attive in L1 e nessuna in L2"
+      ],
       "levels": [
         {
           "level": 1,
           "snapshot_id": "NUT-ITC1.LVL-1",
-          "status": "no_update",
-          "remote_modification_time": "2026-12-31T07:41:03.753+00:00",
-          "remote_file": "IT-CCISS-NeTEx_L1_ITC1_612310300_2026_12_31_08_38_32.xml.zip",
-          "current_file": "IT-CCISS-NeTEx_L1_ITC1_612310300_2026_12_31_08_38_32.xml.zip",
+          "status": "feed_warning",
+          "remote_modification_time": "2027-01-01T07:38:01.086+00:00",
+          "remote_file": "IT-CCISS-NeTEx_L1_ITC1_701010300_2027_01_01_08_35_42.xml.zip",
           "feed": {
-            "ref_date": "2026-12-31",
+            "ref_date": "2027-01-01",
             "windows": {
               "now": [
-                "2026-12-31",
-                "2027-01-06"
+                "2027-01-01",
+                "2027-01-07"
               ],
               "horizon": [
-                "2027-01-14",
-                "2027-01-20"
+                "2027-01-15",
+                "2027-01-21"
               ]
             },
             "lines": 1181,
             "stop_places": 30057,
-            "service_journeys": 92400,
-            "sj_active_now": 48136,
-            "sj_active_horizon": 38238,
-            "sj_expired": 11950,
-            "sj_expired_pct": 12.9,
+            "service_journeys": 89511,
+            "sj_active_now": 46781,
+            "sj_active_horizon": 38241,
+            "sj_expired": 22888,
+            "sj_expired_pct": 25.6,
             "operators_with_lines": 61
           },
-          "transit_stats": null
+          "operators_attention": {},
+          "baseline_delta": {
+            "baseline": 45994,
+            "current": 38241,
+            "change_pct": -16.9
+          },
+          "warnings": [
+            "orari scaduti: 22,888 corse su 89,511 (26%) non hanno piu' giorni di servizio",
+            "operatore senza servizio attivo: AMAG (16 linee, 518 corse, 518 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: ASP (31 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: Autolinee Giachino S.r.l. (27 linee, 390 corse, 390 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: Autolinee Nuova Benese S.r.l. (11 linee, 230 corse, 230 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: Autolinee Val Borbera (5 linee, 52 corse, 52 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: Azienda Multiservizi Casalese S.p.A. (7 linee, 76 corse, 76 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: BUS COMPANY (187 linee, 3,730 corse, 3,730 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: COAS (8 linee, 110 corse, 110 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: Consorzio GrandaBus (20 linee, 838 corse, 838 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: GUNETTO Autolinee S.r.l. (7 linee, 162 corse, 162 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: Nuova S.A.A.R. S.r.l. (8 linee, 76 corse, 76 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: S.A.C. S.r.l. (11 linee, 226 corse, 226 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: SAV Autolinee S.r.l. (7 linee, 106 corse, 106 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: STAC Autoticino (14 linee, 235 corse, 235 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,992 corse, 3,992 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: Trotta Bus (12 linee, 160 corse, 160 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "contenuto: 38,241 corse attive a 2-3 settimane vs baseline 45,994 (-17%)"
+          ]
         },
         {
           "level": 2,
           "snapshot_id": "NUT-ITC1.LVL-2",
-          "status": "no_update",
-          "remote_modification_time": "2026-12-31T08:39:21.222+00:00",
-          "remote_file": "IT-CCISS-NeTEx_L2_ITC1_612310300_2026_12_31_09_36_40.xml.zip",
-          "current_file": "IT-CCISS-NeTEx_L2_ITC1_612310300_2026_12_31_09_36_40.xml.zip",
+          "status": "feed_warning",
+          "remote_modification_time": "2027-01-01T08:06:27.804+00:00",
+          "remote_file": "IT-CCISS-NeTEx_L2_ITC1_701010300_2027_01_01_09_04_26.xml.zip",
           "feed": {
-            "ref_date": "2026-12-31",
+            "ref_date": "2027-01-01",
             "windows": {
               "now": [
-                "2026-12-31",
-                "2027-01-06"
+                "2027-01-01",
+                "2027-01-07"
               ],
               "horizon": [
-                "2027-01-14",
-                "2027-01-20"
+                "2027-01-15",
+                "2027-01-21"
               ]
             },
             "lines": 599,
             "stop_places": 19404,
-            "service_journeys": 82715,
-            "sj_active_now": 43126,
+            "service_journeys": 79826,
+            "sj_active_now": 45373,
             "sj_active_horizon": 36871,
-            "sj_expired": 7823,
-            "sj_expired_pct": 9.5,
+            "sj_expired": 15146,
+            "sj_expired_pct": 19.0,
             "operators_with_lines": 20
           },
-          "transit_stats": {
-            "stops": 19378,
-            "patterns": 4763,
-            "constrained_transfers": 0,
-            "vertices": 2838011,
-            "edges": 7316650,
-            "patterns_removed": 873,
-            "patterns_total_in_feed": 5636,
-            "isolated_stops": 126,
-            "transfers": 332947
-          }
+          "operators_attention": {},
+          "baseline_delta": {
+            "baseline": 45994,
+            "current": 36871,
+            "change_pct": -19.8
+          },
+          "warnings": [
+            "operatore senza servizio attivo: AMAG (16 linee, 518 corse, 518 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: ASP (31 linee, 370 corse, 370 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: Azienda Multiservizi Casalese S.p.A. (7 linee, 76 corse, 76 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: S.T.A.C. - SOCIETA' TRASPORTI AUTOMOBILISTICI CASALESI (12 linee, 209 corse, 209 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "operatore senza servizio attivo: TRENITALIA (7 linee, 3,149 corse, 3,149 scadute, nessuna attiva nei prossimi giorni ne' tra 2027-01-15 e 2027-01-21)",
+            "contenuto: 36,871 corse attive a 2-3 settimane vs baseline 45,994 (-20%)"
+          ]
         }
       ]
     }
